@@ -16,13 +16,13 @@
 
 ---
 
-#Is there a way to get the RB1, RB2, Lego export? Can I buy a brand new copy and redeem the unused code? Can I play a copy of those games while signed in like for the RB3 export?
+**Is there a way to get the RB1, RB2, Lego export? Can I buy a brand new copy and redeem the unused code? Can I play a copy of those games while signed in like for the RB3 export?**
 
 * No. It is no longer possible to get these exports if you didn't already export in the past.
 
 ---
 
-##I don't remember if I exported. How can I check?
+**I don't remember if I exported. How can I check?**
 
 * For PS3: Go [here](https://store.playstation.com/#!/en-us/download/list) and check for the export key/packs.
 
@@ -30,43 +30,43 @@
 
 ---
 
-##Are any songs be missing from the Rock Band 3 export?
+**Are any songs be missing from the Rock Band 3 export?**
 
 * No. The entire on-disc setlist is part of the export.
 
 ---
 
-##Can I get the RB3 export by playing a used copy of RB3 on PS3/360?
+**Can I get the RB3 export by playing a used copy of RB3 on PS3/360?**
 
 * Yes. Many people have confirmed they were able to get it with a used copy.
 
 ---
 
-##How do I get verified for the RB3 export?
+**How do I get verified for the RB3 export?**
 
 * Play a copy of RB3 on your PS3/360 while signed in on your account. Now just wait 1-3 days and you should be able to buy the export in the RB4 Music Store.
 
 ---
 
-##Is it possible to get my export cross-platform? (ex. 360 to PS4, PS3 to  XB1, Wii to  XB1, Wii to  PS4)
+**Is it possible to get my export cross-platform? (ex. 360 to PS4, PS3 to  XB1, Wii to  XB1, Wii to  PS4)**
 
 * No.
 
 ---
 
-##How long do I have before the Rock Band 3 export offer expires?
+**How long do I have before the Rock Band 3 export offer expires?**
 
 * The export offer will be valid for the foreseeable future. Harmonix will give plenty of notice before the export is going to expire. [Source](http://www.harmonixmusic.com/blog/everything-you-need-to-know-about-previous-game-soundtracks-in-rock-band-4/)
 
 ---
 
-##Will the 9 additional tracks from the European version of Rock Band 1 be included when importing RB1 into RB4?
+**Will the 9 additional tracks from the European version of Rock Band 1 be included when importing RB1 into RB4?**
 
 * No they are unavailable due to licensing complications. [[Source]](https://www.reddit.com/r/Rockband/comments/40z637/rock_band_1_export_now_available_for_scea_msft/cyzndrr)
 
 ---
 
-##I missed my chance to export RB1, RB2, and Lego. Will the songs be available to purchase as DLC in the RB Store?
+**I missed my chance to export RB1, RB2, and Lego. Will the songs be available to purchase as DLC in the RB Store?**
 
 * No. Harmonix would need to re-license the songs to be able to sell them as DLC which isn't something they currently plan on doing. They haven't ruled out the possibility though.
 
