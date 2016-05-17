@@ -1,1 +1,15 @@
-Welcome to the Rock-Band-Exports wiki!
+#Please read
+The following games **CAN'T BE EXPORTED ANYMORE**:
+* Rock Band 1
+* Rock Band 2
+* Lego Rock Band 
+
+Even if you buy a brand new copy, or had one in the past, it is no longer possible.
+
+***
+
+The following games **CAN BE EXPORTED**:
+* Rock Band 3
+* Rock Band Blitz
+* _Green Day:Rock Band (US PS3)_
+* Track Pack Discs  can still be exported.
