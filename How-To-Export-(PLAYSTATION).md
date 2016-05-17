@@ -1,4 +1,4 @@
-These are instructions on how to export a game that you never exported previously. Instructions are only included for games that can still be exported.
+**These are instructions on how to export a game that you never exported previously. Instructions are only included for games that can still be exported.**
 
 ---
 
