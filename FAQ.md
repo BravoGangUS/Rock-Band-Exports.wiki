@@ -94,7 +94,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 ---
 
-**Can I get the RB3 export by playing a used copy of RB3 on PS3/360?**
+**Can I get the RB3 export by playing a used copy?**
 
 * Yes. Many people have confirmed they were able to get it with a used copy.
 
@@ -102,7 +102,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 **How do I get verified for the RB3 export?**
 
-* Play a copy of RB3 on your PS3/360 while signed in on your account. Now just wait 1-3 days and you should be able to buy the export in the RB4 Music Store.
+* Play RB3 on your PS3/360 while signed in on your account. Then just wait 1-3 days and you should be able to buy the export in the RB4 Music Store.
 
 ---
 
