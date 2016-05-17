@@ -13,6 +13,6 @@ The following games **CAN BE EXPORTED**:
 * Rock Band 3
 * Rock Band Blitz
 * _Green Day:Rock Band (US PS3 Only)_
-* Track Pack Discs  can still be exported.
+* Track Pack Discs
 
 Check the [How To Export](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/How-to-export) section for instructions.
