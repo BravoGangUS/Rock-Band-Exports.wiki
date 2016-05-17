@@ -2,8 +2,6 @@ These are instructions on how to export a game that you never exported previousl
 
 ---
 
-**Playstation**
-
 Game|How do I export...?|
 :--:|:--|:--:|:--:|:--:|:--:|
 ![RockBand 3](http://i.imgur.com/ez7xsFD.jpg)|Start Rock Band 4. Navigate to "Get More Songs". Scroll down to the "Exports" tab and select "Rock Band 3". Select "RB3 Disc Export Pack". You will then be taken to the purchase screen to complete the RB3 export. **NOTE: You must have been verified by HMX's automatic verification process to be able to get the RB3 export.**|
