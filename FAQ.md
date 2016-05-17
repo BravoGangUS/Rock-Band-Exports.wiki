@@ -1,3 +1,5 @@
+#General
+
 **Which exports can I currently download for RB4?**
 
 * Rock Band 1 (Not available yet for SCEE PS4)
@@ -29,6 +31,8 @@
 * For 360: Go [here](https://live.xbox.com/en-US/download/history). Then on the left select "Game Addon" and scroll through to see if the export key/export pack is present.
 
 ---
+
+#Rock Band 3
 
 **Are any songs be missing from the Rock Band 3 export?**
 
