@@ -9,8 +9,8 @@ Game|How do I export...?|
 ![RockBand 3](http://i.imgur.com/ez7xsFD.jpg)|Start Rock Band 4. Navigate to "Get More Songs". Scroll down to the "Exports" tab and select "Rock Band 3". You will then be taken to a purchase screen to complete the RB3 export. **NOTE: You must have been verified by HMX's automatic verification process to be able to get the RB3 export.**
 ![Rock Band Blitz](http://i.imgur.com/1bqPFX5.jpg)|Buy Rock Band Blitz and start up the game. After loading your DLC it will ask you to download the Blitz Soundtrack. Accept it and you will now have the soundtrack on your account which should result in the individual Blitz tracks showing up as free in the Xbox Marketplace.
 Track Pack Discs|On your 360 go to "Manage Account". Then enter the unused code from your Track Pack. Now select "Redeem Code" and follow the on-screen instructions.
-    
-[](#s "")
+
+---
 
 **Playstation**
 
