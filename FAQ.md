@@ -1,1 +1,103 @@
-Coming soon
+##Which exports can I currently download for RB4?
+
+* Rock Band 1 (Not available yet for SCEE PS4)
+
+* Rock Band 2 (Not available yet for SCEE PS4)
+
+* Rock Band 3
+
+* Rock Band Blitz
+
+* Lego Rock Band (Not available yet for SCEE PS4)
+
+* AC/DC Live:Track Pack (XB1 only)
+
+* Green Day:Rock Band (XB1 only)
+
+---
+
+##Is there a way to get the RB1, RB2, Lego export? Can I buy a brand new copy and redeem the unused code? Can I play a copy of those games while signed in like for the RB3 export?
+
+* No. It is no longer possible to get these exports if you didn't already export in the past.
+
+---
+
+##I don't remember if I exported. How can I check?
+
+* For PS3: Go [here](https://store.playstation.com/#!/en-us/download/list) and check for the export key/packs.
+
+* For 360: Go [here](https://live.xbox.com/en-US/download/history). Then on the left select "Game Addon" and scroll through to see if the export key/export pack is present.
+
+---
+
+##Are any songs be missing from the Rock Band 3 export?
+
+* No. The entire on-disc setlist is part of the export.
+
+---
+
+##Can I get the RB3 export by playing a used copy of RB3 on PS3/360?
+
+* Yes. Many people have confirmed they were able to get it with a used copy.
+
+---
+
+##How do I get verified for the RB3 export?
+
+* Play a copy of RB3 on your PS3/360 while signed in on your account. Now just wait 1-3 days and you should be able to buy the export in the RB4 Music Store.
+
+---
+
+##Is it possible to get my export cross-platform? (ex. 360 to PS4, PS3 to  XB1, Wii to  XB1, Wii to  PS4)
+
+* No.
+
+---
+
+##How long do I have before the Rock Band 3 export offer expires?
+
+* The export offer will be valid for the foreseeable future. Harmonix will give plenty of notice before the export is going to expire. [Source](http://www.harmonixmusic.com/blog/everything-you-need-to-know-about-previous-game-soundtracks-in-rock-band-4/)
+
+---
+
+##Will the 9 additional tracks from the European version of Rock Band 1 be included when importing RB1 into RB4?
+
+* No they are unavailable due to licensing complications. [[Source]](https://www.reddit.com/r/Rockband/comments/40z637/rock_band_1_export_now_available_for_scea_msft/cyzndrr)
+
+---
+
+##I missed my chance to export RB1, RB2, and Lego. Will the songs be available to purchase as DLC in the RB Store?
+
+* No. Harmonix would need to re-license the songs to be able to sell them as DLC which isn't something they currently plan on doing. They haven't ruled out the possibility though.
+
+Here are some songs from those games that were made into DLC:
+
+Song|Origin|Playstation 4|Xbox One|
+:--:|:--:|:--:|:--:|
+Blood Doll* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Brainpower* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Can't Let Go* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Day Late Dollar Short*|RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+I Get By* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Outside* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Run to the Hills |RB1| [Purchase](http://bit.ly/1RBugwa) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Run-to-the-Hills-Original-Version-Iron-Maiden/07194874-b9eb-490f-a411-63c03b9b751e)|
+Seven* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Tom Sawyer |RB1| [Purchase](http://bit.ly/1OborDr) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Tom-Sawyer-Original-Version-Rush/e33ead84-6b3b-4614-8c3e-f9be42d04f10)|
+Wanted Dead or Alive|RB1|[Purchase](https://store.playstation.com/#!/en-us/games/addons/'wanted-dead-or-alive'-bon-jovi/cid=UP8802-BLUS30463_00-RBWANTEDDCCFF064)|[Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Wanted-Dead-or-Alive-Bon-Jovi/4ff07fe9-a06f-4b58-b879-25be6e9e813b)|
+A Jagged Gorgeous Winter* |RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Alive (Live) |RB2| [Purchase](http://bit.ly/1kW8p5E) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Alive-Live-Drop-in-the-Park-Pearl-Jam/95a806e9-78e4-489f-9cc9-1832ee69b4e4)
+Conventional Lover* |RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Get Clean* |RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Give It Away** |RB2|  [Purchase](https://store.playstation.com/#!/en-us/games/addons/'give-it-away'-red-hot-chili-peppers/cid=UP8802-BLUS30463_00-RBGIVEITAC3FBC00) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Give-It-Away-Red-Hot-Chili-Peppers/46629805-1a4a-44c6-83b8-d93b895beb88)
+Livin' on a Prayer |RB2|  [Purchase](https://store.playstation.com/#!/en-us/games/addons/'livin'-on-a-prayer'-bon-jovi/cid=UP8802-BLUS30463_00-RBLIVINONCCFF062) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Livin-on-a-Prayer-Bon-Jovi/078ee938-cb72-4013-800e-a9a45777ecd1)
+Rob the Prez-O-Dent* |RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Shoulder To The Plow|RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Spoonman** |RB2|  [Purchase](https://store.playstation.com/#!/en-us/games/addons/'spoonman'-soundgarden/cid=UP8802-BLUS30463_00-RBSPOONMABD83C00) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Spoonman-Soundgarden/f86c0282-fb80-4553-ae11-d68ea92cb80e)
+Fire (Live) | Lego | [Purchase](http://bit.ly/1UFIw6D) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Fire-Live-Jimi-Hendrix/f42b8010-b9ee-4f53-80cc-8acd1ae97cfc)
+We Are the Champions | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'we-are-the-champions'-queen/cid=UP8802-BLUS30463_00-RBWEARETHCCFF089) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/We-Are-the-Champions-Queen/c2e76a15-6aa2-4ced-b293-dbe00caf5aee)
+We Will Rock You | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'we-will-rock-you'-queen/cid=UP8802-BLUS30463_00-RBWEWILLRCCFF08A) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/We-Will-Rock-You-Queen/2b1319e6-7230-479c-9c5e-103a2c97a670)
+You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'you-give-love-a-bad-name'-bon-jovi/cid=UP8802-BLUS30463_00-RBYOUGIVECCFF067) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/You-Give-Love-a-Bad-Name-Bon-Jovi/529e7f61-d3e5-4dba-9d41-1166131aa913)
+
+*Only available as part of a pack.
+
+**Available as part of the RB Blitz export.
