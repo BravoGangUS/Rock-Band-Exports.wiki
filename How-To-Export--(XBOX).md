@@ -1,17 +1,20 @@
-These are instructions on how to export a game that you never exported previously. Instructions are only included for games that can still be exported.
+**These are instructions on how to export a game that you never exported previously. Instructions are only included for games that can still be exported.**
 
 ---
 
-#Rock Band 3
+###Rock Band 3
 
 ![RockBand 3](http://i.imgur.com/ez7xsFD.jpg)
 
+* Play RB3 on a 360
 * Start Rock Band 4. 
 * Navigate to "Get More Songs".
 * Scroll down to the "Exports" tab and select "Rock Band 3". 
 * You will then be taken to a purchase screen to complete the RB3 export. **NOTE: You must have been verified by HMX's automatic verification process to be able to get the RB3 export.**
 
-#Rock Band Blitz
+---
+
+###Rock Band Blitz
 
 ![Rock Band Blitz](http://i.imgur.com/1bqPFX5.jpg)
 
@@ -19,7 +22,9 @@ These are instructions on how to export a game that you never exported previousl
 * After loading your DLC it will ask you to download the Blitz Soundtrack. 
 * Accept it and you will now have the soundtrack on your account which should result in the individual Blitz tracks showing up as free in the Xbox Marketplace.
 
-#Track Pack Discs
+---
+
+###Track Pack Discs
 
 * On your 360 go to "Manage Account". 
 * Enter the unused code from your Track Pack.
