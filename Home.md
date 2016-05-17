@@ -2,7 +2,8 @@
 The following games **CAN'T BE EXPORTED ANYMORE**:
 * Rock Band 1
 * Rock Band 2
-* Lego Rock Band 
+* Green Day:Rock Band
+* Lego Rock Band
 
 Even if you buy a brand new copy, or had one in the past, it is no longer possible.
 
