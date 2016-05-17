@@ -6,7 +6,6 @@
 
 ![RockBand 3](http://i.imgur.com/ez7xsFD.jpg)
 
-* Play RB3 on a 360
 * Start Rock Band 4. 
 * Navigate to "Get More Songs".
 * Scroll down to the "Exports" tab and select "Rock Band 3". 
