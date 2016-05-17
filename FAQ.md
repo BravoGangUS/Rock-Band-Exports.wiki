@@ -79,7 +79,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 #Rock Band 1
 
-**Will the 9 additional tracks from the European version of Rock Band 1 be included when importing RB1 into RB4?**
+**Will the 9 additional tracks from the European version of RB1 be included when downloading the RB1 export for RB4?**
 
 * No they are unavailable due to licensing complications. [Source](https://www.reddit.com/r/Rockband/comments/40z637/rock_band_1_export_now_available_for_scea_msft/cyzndrr)
 
@@ -88,7 +88,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 #Rock Band 3
 
-**Are any songs be missing from the Rock Band 3 export?**
+**Are any songs be missing from the RB3 export?**
 
 * No. The entire on-disc setlist is part of the export.
 
@@ -106,6 +106,6 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 ---
 
-**How long do I have before the Rock Band 3 export offer expires?**
+**How long do I have before the RB3 export offer expires?**
 
 * The export offer will be valid for the foreseeable future. Harmonix will give plenty of notice before the export is going to expire. [Source](http://www.harmonixmusic.com/blog/everything-you-need-to-know-about-previous-game-soundtracks-in-rock-band-4/)
