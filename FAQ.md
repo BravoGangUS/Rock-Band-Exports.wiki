@@ -81,7 +81,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 **Will the 9 additional tracks from the European version of Rock Band 1 be included when importing RB1 into RB4?**
 
-* No they are unavailable due to licensing complications. [[Source]](https://www.reddit.com/r/Rockband/comments/40z637/rock_band_1_export_now_available_for_scea_msft/cyzndrr)
+* No they are unavailable due to licensing complications. [Source](https://www.reddit.com/r/Rockband/comments/40z637/rock_band_1_export_now_available_for_scea_msft/cyzndrr)
 
 ---
 
