@@ -11,7 +11,8 @@
 * Start up Rock Band 4. 
 * Navigate to "Get More Songs". 
 * Scroll down to the "Exports" tab and select "Rock Band 3".
-* Select "RB3 Disc Export Pack". You will then be taken to the purchase screen to complete the RB3 export. 
+* Select "RB3 Disc Export Pack".
+* You will then be taken to the purchase screen to complete the RB3 export. 
 
 ---
 
