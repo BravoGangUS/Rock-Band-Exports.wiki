@@ -1,3 +1,7 @@
+This table shows which exports are currently available to download for RB4 based on platform and region.
+
+---
+
 Game|PS4 SCEA|PS4 SCEE|XB1|
 :--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 Rock Band 1|Yes|No|Yes|
