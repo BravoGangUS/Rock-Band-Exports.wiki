@@ -57,7 +57,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 *Only available as part of a pack.
 
-**Available as part of the RB Blitz export.
+**Also available as part of the Blitz export.
 
 ---
 
