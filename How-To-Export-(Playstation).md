@@ -27,11 +27,11 @@
 
 ![Rock Band Blitz](http://i.imgur.com/1bqPFX5.jpg)
 
-**US Instructions**: 
+**Instructions for US/CA users**: 
 * Buy RB:Blitz.
 * Go [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800) to download the export or search the PS Store website for "Rock Band Blitz Soundtrack." 
 
-**Non-US Instructions**: 
+**Instructions for EU/AU users**: 
 * Start up Rock Band Blitz.
 * After loading your DLC it will ask you to download the Blitz Soundtrack.
 * Accept it and you will now have the soundtrack on your account.
