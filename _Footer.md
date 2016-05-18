@@ -1,1 +1,0 @@
-https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Download-Instructions
