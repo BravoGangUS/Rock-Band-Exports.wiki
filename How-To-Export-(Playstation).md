@@ -45,6 +45,10 @@
 
 ###Track Pack Discs
 
+![](http://i.imgur.com/HDKRKzz.jpg) ![](http://i.imgur.com/tPzQXv5.jpg) ![](http://i.imgur.com/65mhDiC.jpg)
+![](http://i.imgur.com/Y7z1xxV.jpg) ![](http://i.imgur.com/EApJpTl.jpg) ![](http://i.imgur.com/dcPwcTL.jpg)
+![](http://i.imgur.com/Ht5M7zf.jpg)
+
 *On your PS3's XMB go to Playstation Network and select "Account Management."
 *Select "Redeem Code" and enter the unused code from your Track Pack.
 *Select continue and follow the on-screen instructions.
