@@ -17,7 +17,7 @@
 
 ###Rock Band Blitz
 
-![Rock Band Blitz](http://i.imgur.com/1bqPFX5.jpg)
+![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
 * Buy Rock Band Blitz and start up the game.
 * After loading your DLC it will ask you to download the Blitz Soundtrack. 
