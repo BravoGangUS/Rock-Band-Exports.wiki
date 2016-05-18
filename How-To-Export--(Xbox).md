@@ -11,7 +11,7 @@
 * Start up Rock Band 4. 
 * On the main menu go to "Get More Songs" then "Store Home".
 * Scroll down to the "Exports" tab and select "Rock Band 3". 
-* You will then be taken to a purchase screen to complete the RB3 export.
+* You will then be taken to a screen to purchase the RB3 export. 
 
 ---
 
