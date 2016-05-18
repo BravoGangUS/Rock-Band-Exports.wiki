@@ -26,10 +26,12 @@
 
 **I don't remember if I exported. How can I check?**
 
-* For PS3: Go [here](https://store.playstation.com/#!/en-us/download/list) and check for the export key/packs. 
- * Optionally you can install [PSDLE](https://repod.github.io/psdle/) which allows you to sort and filter your download list which makes it a lot easier to [find what you are looking for](http://i.imgur.com/b6O115D.png)
+For PS3:
+* Go [here](https://store.playstation.com/#!/en-us/download/list) and check for the export key/packs. 
+* Optional: Install [PSDLE](https://repod.github.io/psdle/) so you can sort and filter your download list which makes it a lot easier to [find what you're looking for.](http://i.imgur.com/b6O115D.png)
 
-* For 360: Go [here](https://live.xbox.com/en-US/download/history). Then on the left select "Game Addon" and scroll through to see if the export key/export pack is present.
+For 360:
+* Go [here](https://live.xbox.com/en-US/download/history). Then on the left select "Game Addon" and scroll through to see if the export key/export pack is present.
 
 ---
 
