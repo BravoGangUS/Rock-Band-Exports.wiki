@@ -29,7 +29,7 @@
 
 ###Rock Band Blitz
 
-![Rock Band Blitz](http://i.imgur.com/1bqPFX5.jpg)
+![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
 **Instructions for US/CA users**: 
 * Buy RB:Blitz.
