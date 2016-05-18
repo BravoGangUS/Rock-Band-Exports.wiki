@@ -19,9 +19,11 @@
 
 ![Green Day Rock Band](http://i.imgur.com/UHTTWuB.jpg)
 
+**NOTE: This "officially" expired but it's been confirmed to work in the US as of 4/30/16. Purchase/Attempt at your own risk.**
+
 * Launch GD:RB (NOT the Plus version) and go to Extras then Export Songs. 
 * Enter an unused 12-digit code from the manual to redeem the Export Entitlement. 
-* Purchase the $10 GD:RB Export.**NOTE: This export *officially* expired however it's been confirmed to work in the US as of **4/30/16**.  Purchase/Attempt at your own risk.**
+* Purchase the $10 GD:RB Export.
 
 ---
 
