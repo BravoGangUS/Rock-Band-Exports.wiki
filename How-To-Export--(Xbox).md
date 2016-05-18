@@ -28,9 +28,7 @@
 ###Track Pack Discs
 
 ![](http://i.imgur.com/HDKRKzz.jpg) ![](http://i.imgur.com/tPzQXv5.jpg) ![](http://i.imgur.com/65mhDiC.jpg)
-
 ![](http://i.imgur.com/Y7z1xxV.jpg) ![](http://i.imgur.com/EApJpTl.jpg) ![](http://i.imgur.com/dcPwcTL.jpg)
-
 ![](http://i.imgur.com/Ht5M7zf.jpg)
 
 * On your 360 go to "Manage Account". 
