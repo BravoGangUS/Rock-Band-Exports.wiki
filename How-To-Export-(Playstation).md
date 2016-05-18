@@ -6,6 +6,8 @@
 
 ![RockBand 3](http://i.imgur.com/ez7xsFD.jpg)
 
+* _If you've never played RB3 on PS3, play it while signed in with your account._
+* _Allow 1 to 3 days for HMX's automatic verification process to entitle you to the RB3 export._
 * Start Rock Band 4. 
 * Navigate to "Get More Songs". 
 * Scroll down to the "Exports" tab and select "Rock Band 3".
