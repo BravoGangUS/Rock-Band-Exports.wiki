@@ -4,7 +4,7 @@
 
 ###Rock Band 3
 
-![RockBand 3](http://i.imgur.com/ez7xsFD.jpg)
+![RockBand 3](http://i.imgur.com/efpJsV8.jpg)
 
 * _If you've never played RB3 on 360, play it while signed in with your account._
 * _Allow 1 to 3 days for HMX's automatic verification process to entitle you to the RB3 export._
@@ -27,9 +27,9 @@
 
 ###Track Pack Discs
 
-![](http://i.imgur.com/HDKRKzz.jpg) ![](http://i.imgur.com/tPzQXv5.jpg) ![](http://i.imgur.com/65mhDiC.jpg)
-![](http://i.imgur.com/Y7z1xxV.jpg) ![](http://i.imgur.com/EApJpTl.jpg) ![](http://i.imgur.com/dcPwcTL.jpg)
-![](http://i.imgur.com/Ht5M7zf.jpg)
+![Track Pack Volume 1](http://i.imgur.com/HDKRKzz.jpg) ![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg) ![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)
+![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg)
+![AC/DC Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
 
 * On your 360 go to "Manage Account". 
 * Enter the unused code from your Track Pack.
