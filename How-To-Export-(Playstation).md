@@ -11,6 +11,8 @@
 * Scroll down to the "Exports" tab and select "Rock Band 3".
 * Select "RB3 Disc Export Pack". You will then be taken to the purchase screen to complete the RB3 export. 
 
+---
+
 ###Green Day:Rock Band
 
 ![Green Day Rock Band](http://i.imgur.com/UHTTWuB.jpg)
@@ -18,6 +20,8 @@
 * Launch GD:RB (NOT the Plus version) and go to Extras then Export Songs. 
 * Enter an unused 12-digit code from the manual to redeem the Export Entitlement. 
 * Purchase the $10 GD:RB Export.**NOTE: This export *officially* expired however it's been confirmed to work in the US as of **4/30/16**.  Purchase/Attempt at your own risk.**|
+
+---
 
 ###Rock Band Blitz
 
@@ -33,5 +37,6 @@
 * Accept it and you will now have the soundtrack on your account.
 * Highlight Rock Band 4 on the PS4 menu then scroll down to My Add-Ons and you should see the individual tracks right at the top.
 
+---
 
 Track Pack Discs|On your PS3's XMB go to Playstation Network and select "Account Management." Then select "Redeem Code" and enter the unused code from your Track Pack. Now select continue and follow the on-screen instructions.|
