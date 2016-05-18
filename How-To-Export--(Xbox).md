@@ -8,7 +8,7 @@
 
 * _If you've never played RB3 on 360, play it while signed in with your account._
 * _Allow 1 to 3 days for HMX's automatic verification process to entitle you to the RB3 export._
-* Start Rock Band 4. 
+* Start up Rock Band 4. 
 * Navigate to "Get More Songs".
 * Scroll down to the "Exports" tab and select "Rock Band 3". 
 * You will then be taken to a purchase screen to complete the RB3 export.
