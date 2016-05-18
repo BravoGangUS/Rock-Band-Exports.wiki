@@ -9,10 +9,10 @@
 * _If you've never played RB3 on PS3, play it while signed in with your account._
 * _Allow 1 to 3 days for HMX's automatic verification process to entitle you to the RB3 export._
 * Start up Rock Band 4. 
-* Navigate to "Get More Songs". 
+* On the main menu go to "Get More Songs" then "Store Home".
 * Scroll down to the "Exports" tab and select "Rock Band 3".
 * Select "RB3 Disc Export Pack".
-* You will then be taken to the purchase screen to complete the RB3 export. 
+* You will then be taken to a screen to purchase the RB3 export. 
 
 ---
 
