@@ -1,8 +1,8 @@
 #General
 
-**Is there a way to get the RB1, RB2, Lego export? Can I buy a brand new copy and redeem the unused code? Can I play a copy of those games while signed in like for the RB3 export?**
+**Is there a way to get the RB1/RB2/Lego export? Can I buy a brand new copy and redeem the unused code? Can I play the game while signed in like for the RB3 export?**
 
-* No. It is no longer possible to get these exports if you didn't already export in the past.
+* No. It is no longer possible to get these exports if you didn't already export in the past. 
 
 ---
 
@@ -25,7 +25,7 @@ For 360:
 
 **I missed my chance to export RB1, RB2, and Lego. Will the songs be available to purchase as DLC in the RB Store?**
 
-* No. Harmonix would need to re-license the songs to be able to sell them as DLC which isn't something they currently plan on doing. They haven't ruled out the possibility though.
+* No. Harmonix would need to re-license the songs to be able to sell them as DLC which isn't something they currently plan on doing.
 
 Here are some songs from those games that were made into DLC:
 
