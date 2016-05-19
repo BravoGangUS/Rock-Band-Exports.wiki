@@ -1,6 +1,6 @@
 **These are instructions to download PREVIOUSLY EXPORTED CONTENT onto RB4.**
 
-Check [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Exports-Currently-Available-for-RB4) to see which exports are currently available on your platform and region.
+Click [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Exports-Currently-Available-for-RB4) to see which exports are currently available on your platform and region.
 
 ---
 
