@@ -1,5 +1,9 @@
 This table shows which exports are currently available to download for RB4 based on platform and region.
 
+SCEA: United States, Canada
+
+SCEE: Europe, Australia
+
 ---
 
 Game|PS4 SCEA|PS4 SCEE|XB1|
