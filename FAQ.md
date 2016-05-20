@@ -6,6 +6,13 @@
 
 ---
 
+**I see the RB1 Export Key/Lego export pack on the Xbox Marketplace. Can I buy that to get the export?**
+
+* No. Trying to buy it will just bring you to an error screen.
+
+
+---
+
 **I don't remember if I exported. How can I check?**
 
 For PS3:
