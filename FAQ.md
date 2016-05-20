@@ -6,13 +6,6 @@
 
 ---
 
-**I see the RB1 Export Key/Lego export pack on the Xbox Marketplace. Can I buy that to get the export?**
-
-* No. Trying to buy it will just bring you to an error screen.
-
-
----
-
 **I don't remember if I exported. How can I check?**
 
 For PS3:
@@ -89,6 +82,11 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 ---
 
+**I see the RB1 Export Key on the Xbox Marketplace. Can I buy that to get the export?**
+
+* No. Trying to buy it will just bring you to an error screen.
+
+---
 
 #Rock Band 3
 
@@ -113,3 +111,11 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 **How long do I have before the RB3 export offer expires?**
 
 * The export offer will be valid for the foreseeable future. Harmonix will give plenty of notice before the export is going to expire. [Source](http://www.harmonixmusic.com/blog/everything-you-need-to-know-about-previous-game-soundtracks-in-rock-band-4/)
+
+---
+
+#Lego Rock Band
+
+**I see the Lego Rock Band Export on the Xbox Marketplace. Can I buy that to get the export?**
+
+* No. Trying to buy it will just bring you to an error screen.
