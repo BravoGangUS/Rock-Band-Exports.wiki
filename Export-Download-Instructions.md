@@ -5,6 +5,7 @@
 * [Rock Band 1](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/574/How-do-I-export-Rock-Band-1-into-Rock-Band-4) - Currently unavailable for SCEE PS4 users
 
 * [Rock Band 2](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/592/How-do-I-export-Rock-Band-2-into-Rock-Band-4) - Currently unavilable for SCEE PS4 users
+ * For SCEA PS4 go [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002)
 
 * [Rock Band 3](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/520/How-do-I-export-Rock-Band-3-into-Rock-Band-4) - Verification can take a few days. For issues, [contact Harmonix](http://www.rockband4.com/ticket/).
 
