@@ -1,6 +1,6 @@
 #General
 
-**Is there a way to get the RB1/RB2/Lego export? Can I buy a brand new copy and redeem the unused code? Can I play the game while signed in like for the RB3 export?**
+**I never exported, is there any way to get the RB1/RB2/Lego export? Can I buy a brand new copy and redeem the unused code? Can I play the game while signed in like for the RB3 export?**
 
 * No. It is no longer possible to get these exports if you didn't already export in the past. 
 
