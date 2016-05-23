@@ -106,7 +106,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 ---
 
-**When I try to download the RB3 export from the music store it says it costs $15. Why do I need to pay for the export?
+**When I try to download the RB3 export from the music store it says it costs $15. Why do I need to pay for the export?**
 
 * This is because the songs were originally licensed to be played on-disc. Harmonix went back and licensed the songs to be exportable into RB4 which results in there being a price for you to export. It was the same for past RB games as well.
 
