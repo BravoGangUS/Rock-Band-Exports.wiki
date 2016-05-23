@@ -90,21 +90,25 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 #Rock Band 3
 
-**Are any songs be missing from the RB3 export?**
 
-* No. The entire on-disc setlist is part of the export.
+**How do I get verified for the RB3 export?**
+
+* Play RB3 on your PS3/360 while signed in on your account. Then just wait 1-3 days and you should be able to buy the export in the RB4 Music Store.
 
 ---
 
 **Can I get the RB3 export by playing a used copy?**
 
 * Yes. Many people have confirmed they were able to get it with a used copy.
+**Are any songs be missing from the RB3 export?**
+
+* No. The entire on-disc setlist is part of the export.
 
 ---
 
-**How do I get verified for the RB3 export?**
+**When I try to download the RB3 export from the music store it says it costs $15. Why do I need to pay for the export?
 
-* Play RB3 on your PS3/360 while signed in on your account. Then just wait 1-3 days and you should be able to buy the export in the RB4 Music Store.
+* This is because the songs were originally licensed to be played on-disc. Harmonix went back and licensed the songs to be exportable into RB4 which results in there being a price for you to export. It was the same for past RB games as well.
 
 ---
 
