@@ -6,7 +6,7 @@
 
 ![RockBand 3](http://i.imgur.com/efpJsV8.jpg)
 
-* _If you've never played RB3 on 360, play it while signed in with your account._
+* _If you've never played RB3 on 360, play any copy (even used) while signed in with your account._
 * _Allow 1 to 3 days for HMX's automatic verification process to entitle you to the RB3 export._
 * Start up Rock Band 4. 
 * On the main menu go to "Get More Songs" then "Store Home".
