@@ -1,5 +1,7 @@
 **These are instructions to download PREVIOUSLY EXPORTED CONTENT onto RB4.**
 
+*If you haven't exported yet check [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki) to see which games can and can't be exported.*
+
 ---
 
 * [Rock Band 1](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/574/How-do-I-export-Rock-Band-1-into-Rock-Band-4) - Currently unavailable for SCEE PS4 users
