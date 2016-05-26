@@ -2,13 +2,9 @@
 
 *Note: These are only available to you if you exported.*
 
-**SCEA**: United States, Canada
-
-**SCEE**: Europe, Australia
-
 ---
 
-Game|PS4 SCEA|PS4 SCEE|XB1|
+Game|PS4 SCEA*|PS4 SCEE**|XB1|
 :--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 Rock Band 1|Yes|No|Yes|
 Rock Band 2|Yes|No|Yes|
@@ -22,3 +18,7 @@ Track Pack Vol. 3: Classic Rock|[Yes](https://store.playstation.com/#!/en-us/gam
 Metal Track Pack|No|No|No|
 Country Track Pack|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-country-track-pack/cid=UP0006-BLUS30050_00-RBTRACKP4CCF0240?smcid=pdc:shop-now:games:ps-playstation-store)|???|Yes|
 Country Track Pack 2|No|???|Yes|
+
+*SCEA: United States, Canada
+
+**SCEE: Europe, Australia
