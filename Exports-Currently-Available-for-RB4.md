@@ -10,7 +10,7 @@ Rock Band 1|Yes|No|Yes|
 Rock Band 2|Yes|No|Yes|
 Rock Band 3|Yes|Yes|Yes|
 Lego Rock Band|Yes|No|Yes|
-Green Day Rock Band|No|No|Yes|
+Green Day Rock Band|Yes|No|Yes|
 Rock Band Blitz|Yes|Yes|Yes|
 AC/DC Live:Track Pack|No|No|Yes|
 Track Pack Vol. 2|No|???|No|
