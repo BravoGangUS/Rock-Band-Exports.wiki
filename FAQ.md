@@ -100,6 +100,9 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 **Can I get the RB3 export by playing a used copy?**
 
 * Yes. Many people have confirmed they were able to get it with a used copy.
+
+---
+
 **Are any songs be missing from the RB3 export?**
 
 * No. The entire on-disc setlist is part of the export.
