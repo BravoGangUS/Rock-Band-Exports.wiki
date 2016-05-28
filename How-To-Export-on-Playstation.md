@@ -59,3 +59,4 @@
 **Option 2**:
 * On your PS3's XMB go to Playstation Network and select "Account Management."
 * Select "Redeem Code" and enter the unused code from your Track Pack.
+* Select continue and follow the on-screen instructions.
