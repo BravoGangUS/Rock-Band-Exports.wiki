@@ -12,7 +12,7 @@ Rock Band 3|Yes|Yes|Yes|
 Lego Rock Band|Yes|No|Yes|
 Green Day Rock Band|Yes|No|Yes|
 Rock Band Blitz|Yes|Yes|Yes|
-AC/DC Live:Track Pack|No|No|Yes|
+AC/DC Live:Track Pack|Yes|No|Yes|
 Track Pack Vol. 2|No|???|No|
 Track Pack Vol. 3: Classic Rock|[Yes](https://store.playstation.com/#!/en-us/games/addons/track-pack-vol-3-classic-rock/cid=UP0006-BLUS30050_00-RBTRACKP3CCF01ED?smcid=pdc:shop-now:games:ps-playstation-store)|???|No|
 Metal Track Pack|No|No|No|
