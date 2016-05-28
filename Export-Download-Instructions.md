@@ -20,3 +20,4 @@
  * For SCEA PS4 go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412)
 
 * [Lego Rock Band](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/590/How-do-I-export-Lego-Rock-Band-into-Rock-Band-4) - Currently unavilable for SCEE PS4 users
+ * For SCEA PS4 go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)
