@@ -1,4 +1,3 @@
-#Please read
 The following games **CAN'T BE EXPORTED ANYMORE**:
 * Rock Band 1
 * Rock Band 2
