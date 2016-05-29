@@ -17,14 +17,16 @@ For 360:
 
 ---
 
-**I exported in the past but I can't find the RB2 or Lego exports in the Exports section of the RB4 Music Store. Where do I get the exports?**
+**I exported in the past but I can't find the RB2, Green Day, or Lego exports in the Exports section of the RB4 Music Store. Where do I get the exports?**
 
 For PS4:
 * [Rock Band 2 Export Pack](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002)
+* [Green Day Rock Band Export Pack](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412) *(Currently only works for people who had Green Day Rock Band Plus)*
 * [Lego Rock Band Export Pack](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)
 
 For XB1:
 * [Rock Band 2 Export - Download Instructions](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/592/How-do-I-export-Rock-Band-2-into-Rock-Band-4)
+* [Green Day Rock Band Export - Download Instructions](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/593/How-do-I-export-Green-Day-Rock-Band-into-Rock-Band-4)
 * [Lego Rock Band Export - Download Instructions](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/590/How-do-I-export-Lego-Rock-Band-into-Rock-Band-4)
 
 ---
