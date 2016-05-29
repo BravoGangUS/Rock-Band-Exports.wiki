@@ -37,9 +37,9 @@ For XB1:
 
 **I missed my chance to export RB1, RB2, and Lego. Will the songs be available to purchase as DLC in the RB Store?**
 
-* No. Harmonix would need to re-license the songs to be able to sell them as DLC which isn't something they currently plan on doing.
+* No. Harmonix would need to re-license the songs to be able to sell them as DLC which is something they don't currently plan on doing. If they *do* re-license anything it will likely only be select songs that are popular/highly requested rather than the entire setlist.
 
-Here are some songs from those games that were made into DLC:
+Here are some songs from those games that were previously made into DLC:
 
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
@@ -72,6 +72,8 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 **Also available as part of the Blitz export.
 
 ---
+---
+---
 
 
 #Rock Band 1
@@ -86,6 +88,8 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 * No. Trying to buy it will just bring you to an error screen.
 
+---
+---
 ---
 
 #Rock Band 3
@@ -119,6 +123,8 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 * The export offer will be valid for the foreseeable future. Harmonix will give plenty of notice before the export is going to expire. [Source](http://www.harmonixmusic.com/blog/everything-you-need-to-know-about-previous-game-soundtracks-in-rock-band-4/)
 
+---
+---
 ---
 
 #Lego Rock Band
