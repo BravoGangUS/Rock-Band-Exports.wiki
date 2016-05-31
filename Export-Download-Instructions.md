@@ -37,7 +37,7 @@ http://harmonixmusic.parature.com/link/portal/16080/16097/Article/589/How-do-I-d
 
 ![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
 ###AC/DC Live Track Pack
-http://harmonixmusic.parature.com/link/portal/16080/16097/Article/591/How-do-I-export-the-AC-DC-Live-Rock-Band-Track-Pack-into-Rock-Band-4)
+http://harmonixmusic.parature.com/link/portal/16080/16097/Article/591/How-do-I-export-the-AC-DC-Live-Rock-Band-Track-Pack-into-Rock-Band-4
 * For SCEA PS4 go [here](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
 * Currently unavailable for SCEE PS4 users
 
