@@ -40,7 +40,7 @@ http://harmonixmusic.parature.com/link/portal/16080/16097/Article/589/How-do-I-d
 ![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
 
 http://harmonixmusic.parature.com/link/portal/16080/16097/Article/591/How-do-I-export-the-AC-DC-Live-Rock-Band-Track-Pack-into-Rock-Band-4
-* For SCEA PS4 go [here](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
+* SCEA PS4 users go [here](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
 * Currently unavailable for SCEE PS4 users
 
 
@@ -50,7 +50,7 @@ http://harmonixmusic.parature.com/link/portal/16080/16097/Article/591/How-do-I-e
 ![Green Day:Rock Band](http://i.imgur.com/2PMPJSU.jpg)
 
 http://harmonixmusic.parature.com/link/portal/16080/16097/Article/593/How-do-I-export-Green-Day-Rock-Band-into-Rock-Band-4)
-* For SCEA PS4 go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412).
+* SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412).
  * *Note: Currently only working for people who had Green Day Rock Band Plus or had a pre-order code.*
 * Currently unavailable for SCEE PS4 users
 
@@ -62,5 +62,5 @@ http://harmonixmusic.parature.com/link/portal/16080/16097/Article/593/How-do-I-e
 ![Lego Rock Band](http://i.imgur.com/JKuOV30.png)
 
 http://harmonixmusic.parature.com/link/portal/16080/16097/Article/590/How-do-I-export-Lego-Rock-Band-into-Rock-Band-4
-* For SCEA PS4 go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)
+* SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)
 * Currently unavilable for SCEE PS4 users
