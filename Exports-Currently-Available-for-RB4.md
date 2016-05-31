@@ -1,6 +1,6 @@
 **This table shows which exports are currently available to download for RB4.**
 
-*Note: These are only available to you if you exported.*
+*Note: They are only available to you if you exported.*
 
 ---
 
@@ -20,7 +20,3 @@ Country Track Pack|[Yes](https://store.playstation.com/#!/en-us/games/addons/roc
 Country Track Pack 2|No|???|Yes|
 
 *Only currently works for Green Day Rock Band Plus. Harmonix is working on getting it working for the standard version.
-
-SCEA: United States, Canada
-
-SCEE: Europe, Australia
