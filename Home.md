@@ -12,6 +12,6 @@ The following games **CAN BE EXPORTED**:
 * Rock Band 3
 * Rock Band Blitz
 * *POSSIBLY* Green Day:Rock Band (US PS3 NON-PLUS Version Only)
-* Track Pack Discs
+* All Track Pack Discs
 
 Click one of the "How To Export" links to the right for instructions.
