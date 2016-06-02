@@ -8,7 +8,7 @@
 
 Game|PS4 SCEA|PS4 SCEE|XB1|
 :--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-Rock Band 1|Yes|No|Yes|
+Rock Band 1|Yes|Yes|Yes|
 Rock Band 2|Yes|No|Yes|
 Rock Band 3|Yes|Yes|Yes|
 Lego Rock Band|Yes|No|Yes|
