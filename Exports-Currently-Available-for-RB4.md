@@ -8,13 +8,13 @@
 
 Game|PS4 SCEA|PS4 SCEE|XB1|
 :--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-Rock Band 1|Yes|Yes|Yes|
-Rock Band 2|Yes|No|Yes|
+Rock Band 1|Yes|[Yes](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462)|Yes|
+Rock Band 2|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002)|No|Yes|
 Rock Band 3|Yes|Yes|Yes|
-Lego Rock Band|Yes|No|Yes|
-Green Day Rock Band|Yes*|No|Yes|
+Lego Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)|No|Yes|
+Green Day Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412)*|No|Yes|
 Rock Band Blitz|Yes|Yes|Yes|
-AC/DC Live:Track Pack|Yes|No|Yes|
+AC/DC Live:Track Pack|[Yes](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)|No|Yes|
 Track Pack Vol. 2|No|???|No|
 Track Pack Vol. 3: Classic Rock|[Yes](https://store.playstation.com/#!/en-us/games/addons/track-pack-vol-3-classic-rock/cid=UP0006-BLUS30050_00-RBTRACKP3CCF01ED?smcid=pdc:shop-now:games:ps-playstation-store)|???|No|
 Metal Track Pack|No|No|No|
