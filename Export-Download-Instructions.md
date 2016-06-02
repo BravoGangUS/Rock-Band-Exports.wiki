@@ -8,7 +8,7 @@
 
 http://harmonixmusic.parature.com/link/portal/16080/16097/Article/574/How-do-I-export-Rock-Band-1-into-Rock-Band-4
 
-* Currently unavailable for SCEE PS4 users
+* For SCEE PS4 go [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462)
 
 ---
 ###Rock Band 2
