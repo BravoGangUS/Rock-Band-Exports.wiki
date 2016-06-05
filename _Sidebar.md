@@ -2,7 +2,7 @@
 
 **Exported Already?**
 * [Currently Available for RB4](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Exports-Currently-Available-for-RB4)
-* [Export Download Instructions](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Download-Instructions)
+* [Download Instructions](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Download-Instructions)
 
 **Haven't Exported Yet?**
 * [Games That Can Still Be Exported](https://github.com/BravoGangUS/Rock-Band-Exports/wiki)
