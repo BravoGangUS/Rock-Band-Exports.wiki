@@ -12,7 +12,7 @@ Rock Band 1|Yes|[Yes](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%
 Rock Band 2|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002)|No|Yes|
 Rock Band 3|Yes|Yes|Yes|
 Lego Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)|No|Yes|
-Green Day Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412)*|No|Yes|
+Green Day Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412)|No|Yes|
 Rock Band Blitz|Yes|Yes|Yes|
 AC/DC Live:Track Pack|[Yes](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)|No|Yes**|
 Track Pack Vol. 2|No|???|Yes**|
@@ -20,7 +20,5 @@ Track Pack Vol. 3: Classic Rock|[Yes](https://store.playstation.com/#!/en-us/gam
 Metal Track Pack|No|No|Yes**|
 Country Track Pack|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-country-track-pack/cid=UP0006-BLUS30050_00-RBTRACKP4CCF0240?smcid=pdc:shop-now:games:ps-playstation-store)|???|Yes**|
 Country Track Pack 2|No|???|Yes**|
-
-**Only currently works for Green Day Rock Band Plus. Harmonix is working on getting it working for the standard version.*
 
 ***Some users are currently unable to download it.*
