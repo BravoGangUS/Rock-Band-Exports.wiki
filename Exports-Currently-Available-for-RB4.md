@@ -1,4 +1,4 @@
-**This table shows which exports are currently available to download for RB4.**
+**This table shows which exports are currently available to download for RB4 *IF YOU PREVIOUSLY EXPORTED*.**
 
 * SCEA: United States, Canada
 
