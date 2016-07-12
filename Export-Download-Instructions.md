@@ -42,6 +42,7 @@ http://harmonixmusic.parature.com/link/portal/16080/16097/Article/589/How-do-I-d
 http://harmonixmusic.parature.com/link/portal/16080/16097/Article/591/How-do-I-export-the-AC-DC-Live-Rock-Band-Track-Pack-into-Rock-Band-4
 * SCEA PS4 users go [here](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
 * Currently unavailable for SCEE PS4 users
+* **Some XB1 users may not be able to download this export currently. Harmonix is working with Microsoft to resolve the issue.**
 
 
 ---
