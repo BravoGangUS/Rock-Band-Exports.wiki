@@ -26,7 +26,11 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577718-How-do-I-export-Rock-Ba
 ![Rock Band 3](http://i.imgur.com/efpJsV8.jpg)
 
 https://harmonix.zendesk.com/hc/en-us/articles/218075647-How-do-I-export-Rock-Band-3-into-Rock-Band-4-
-* Verification can take a few days. For issues, [contact Harmonix](http://www.rockband4.com/ticket/).
+* Start up Rock Band 4.
+* On the main menu go to "Get More Songs" then "Store Home".
+* Scroll down to the "Exports" tab and select "Rock Band 3".
+* You will then be taken to a screen to purchase the RB3 export.
+* **Verification can take a few days. For issues, [contact Harmonix](http://www.rockband4.com/ticket/).**
 
 ---
 
