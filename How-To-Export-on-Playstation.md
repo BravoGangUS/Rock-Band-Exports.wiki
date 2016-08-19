@@ -18,18 +18,6 @@
 
 ---
 
-###Green Day:Rock Band
-
-![Green Day Rock Band](http://i.imgur.com/UHTTWuB.jpg)
-
-**NOTE: This "officially" expired but it's been confirmed to work in the US as of 7/5/16. Purchase/Attempt at your own risk.**
-
-* Launch GD:RB (NOT the Plus version) and go to Extras then Export Songs. 
-* Enter an unused 12-digit code from the manual to redeem the Export Entitlement. 
-* Purchase the $10 GD:RB Export.
-
----
-
 ###Rock Band Blitz
 
 ![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
