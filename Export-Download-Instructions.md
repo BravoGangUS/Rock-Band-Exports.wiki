@@ -38,16 +38,6 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577718-How-do-I-export-Rock-Ba
 https://harmonix.zendesk.com/hc/en-us/articles/217577078-How-do-I-download-the-Rock-Band-Blitz-soundtrack-into-Rock-Band-4-
 
 ---
-###AC/DC Live Track Pack
-![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
-
-https://harmonix.zendesk.com/hc/en-us/articles/218114217-How-do-I-export-the-AC-DC-Live-Rock-Band-Track-Pack-into-Rock-Band-4-
-* SCEA PS4 users go [here](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
-* Currently unavailable for SCEE PS4 users
-* **Some XB1 users may not be able to download this export currently. Harmonix is working with Microsoft to resolve the issue.**
-
-
----
 
 ###Green Day:Rock Band
 ![Green Day:Rock Band](http://i.imgur.com/2PMPJSU.jpg)
@@ -55,8 +45,6 @@ https://harmonix.zendesk.com/hc/en-us/articles/218114217-How-do-I-export-the-AC-
 https://harmonix.zendesk.com/hc/en-us/articles/217577198-How-do-I-export-Green-Day-Rock-Band-into-Rock-Band-4-
 * SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412).
 * Currently unavailable for SCEE PS4 users
-
-
 
 ---
 
@@ -66,3 +54,21 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577198-How-do-I-export-Green-D
 https://harmonix.zendesk.com/hc/en-us/articles/218045097-How-do-I-export-Lego-Rock-Band-into-Rock-Band-4-
 * SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)
 * Currently unavilable for SCEE PS4 users
+
+---
+
+###AC/DC Live Track Pack
+![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
+
+https://harmonix.zendesk.com/hc/en-us/articles/218114217-How-do-I-export-the-AC-DC-Live-Rock-Band-Track-Pack-into-Rock-Band-4-
+* SCEA PS4 users go [here](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
+* Currently unavailable for SCEE PS4 users
+* **Some XB1 users may not be able to download this export currently. Harmonix is working with Microsoft to resolve the issue.**
+
+---
+
+###Other Track Pack Discs
+
+![Track Pack Volume 1](http://i.imgur.com/HDKRKzz.jpg) ![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg) ![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)
+![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg)
+![AC/DC Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
