@@ -58,19 +58,27 @@ https://harmonix.zendesk.com/hc/en-us/articles/218045097-How-do-I-export-Lego-Ro
 ---
 
 ###AC/DC Live Track Pack
-![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
+
 
 https://harmonix.zendesk.com/hc/en-us/articles/218114217-How-do-I-export-the-AC-DC-Live-Rock-Band-Track-Pack-into-Rock-Band-4-
-* SCEA PS4 users go [here](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
-* Currently unavailable for SCEE PS4 users
 * **Some XB1 users may not be able to download this export currently. Harmonix is working with Microsoft to resolve the issue.**
 
 ---
 
-###Other Track Pack Discs
+###Track Pack Discs
 
 ![Track Pack Volume 1](http://i.imgur.com/HDKRKzz.jpg) ![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg) ![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)
-![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg)
+![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg) ![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
+
+
+XB1:
+* Sign in to the Xbox Live account with which you exported the track pack.
+* On the Xbox One Home screen, navigate to the My Games and Apps.
+* Navigate to Games.
+* Navigate to Rock Band 4.
+* Press the start button and choose Manage Rock Band 4.
+* Navigate to Ready to Install – If you are entitled to the content, you should see the tracks appear in this section.
+
 
 PS4 (SCEA):
 * [Track Pack Volume 2](https://store.playstation.com/#!/en-us/games/addons/rock-band-track-pack-vol-2-export-pack/cid=UP0006-CUSA03284_00-RBTRACKP2CCF00DD)
