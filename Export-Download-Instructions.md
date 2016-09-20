@@ -76,3 +76,4 @@ XB1:
 * Navigate to Rock Band 4.
 * Press the start button and choose Manage Rock Band 4.
 * Navigate to Ready to Install – If you are entitled to the content, you should see the tracks appear in this section.
+* **Note: Some users are currently unable to download AC/DC Track Pack, Track Pack Vol 2, Metal Track Pack, Country Track Pack and Country Track Pack Vol 2. Harmonix is working with Microsoft to resolve the issue.**
