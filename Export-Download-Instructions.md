@@ -57,14 +57,6 @@ https://harmonix.zendesk.com/hc/en-us/articles/218045097-How-do-I-export-Lego-Ro
 
 ---
 
-###AC/DC Live Track Pack
-
-
-https://harmonix.zendesk.com/hc/en-us/articles/218114217-How-do-I-export-the-AC-DC-Live-Rock-Band-Track-Pack-into-Rock-Band-4-
-* **Some XB1 users may not be able to download this export currently. Harmonix is working with Microsoft to resolve the issue.**
-
----
-
 ###Track Pack Discs
 
 ![Track Pack Volume 1](http://i.imgur.com/HDKRKzz.jpg) ![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg) ![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)
