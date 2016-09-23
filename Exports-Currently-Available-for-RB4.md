@@ -1,6 +1,6 @@
 **This table shows which *PREVIOUSLY EXPORTED CONTENT* is currently available to download for RB4.**
 
-* If you didn't already export in the past, check [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki) to see what is still exportable.
+* If you didn't already export in the past then this table doesn't apply to you and you should instead go [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki) to see what is still exportable.
 
 ---
 
