@@ -34,6 +34,11 @@
 ![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg)
 ![AC/DC Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
 
+**Option 1**:
+* Enter the unused code from your Track Pack [here](https://account.xbox.com/en-US/PaymentAndBilling/RedeemCode).
+* Follow the on-screen instructions.
+
+**Option 2**:
 * On your 360 go to "Manage Account". 
 * Enter the unused code from your Track Pack.
 * Select "Redeem Code" and follow the on-screen instructions.
