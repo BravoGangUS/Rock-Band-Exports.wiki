@@ -11,10 +11,12 @@ Rock Band 2|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-
 Rock Band 3|Yes|Yes|Yes|
 Lego Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)|No|Yes|
 Green Day Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412)|No|Yes|
-Rock Band Blitz| [Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800) |Yes|Yes|
+Rock Band Blitz| [Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800) |Yes*|Yes|
 AC/DC Live:Track Pack|[Yes](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)|No|Yes|
 Track Pack Vol. 2|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-track-pack-vol-2-export-pack/cid=UP0006-CUSA03284_00-RBTRACKP2CCF00DD)|No|Yes|
 Track Pack Vol. 3: Classic Rock|[Yes](https://store.playstation.com/#!/en-us/games/addons/track-pack-vol-3-classic-rock/cid=UP0006-BLUS30050_00-RBTRACKP3CCF01ED?smcid=pdc:shop-now:games:ps-playstation-store)|No|No|
 Metal Track Pack|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-metal-track-pack-export/cid=UP0006-CUSA03284_00-RBTRACKP5CCF023F)|No|Yes|
 Country Track Pack|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-country-track-pack/cid=UP0006-BLUS30050_00-RBTRACKP4CCF0240?smcid=pdc:shop-now:games:ps-playstation-store)|No|Yes|
 Country Track Pack 2| [Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-country-vol-2-track-pack-export/cid=UP0006-CUSA03284_00-RBCOUNTRYFFF0064) |No|Yes|
+
+**Requires a PS3. Go [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/How-To-Export-on-Playstation) to find the steps.
