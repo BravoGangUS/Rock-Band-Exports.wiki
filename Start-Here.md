@@ -1,6 +1,6 @@
 Which export are you interested in playing on Rock Band 4?
 
-![Rock Band 1](http://i.imgur.com/tfyqwRY.png)
+[![Rock Band 1](http://i.imgur.com/tfyqwRY.png)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-1)
 * [Rock Band 1](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-1)
 * [Rock Band 2](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-2)
 * [Rock Band 3](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-3)
