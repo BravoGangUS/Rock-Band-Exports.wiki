@@ -1,4 +1,4 @@
 Did you purchase the **Rock Band Song Export Key** while it was still available in the Playstation Store or Xbox Marketplace?
 
-* Yes
-* No
+* [Yes](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-1-(Yes))
+* [No](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-1-(No))
