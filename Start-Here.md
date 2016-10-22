@@ -8,6 +8,4 @@ Which export are you interested in playing on Rock Band 4?
 
 [![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-Blitz)
 
-(https://github.com/BravoGangUS/Rock-Band-Exports/wiki/The-Beatles-Rock-Band)
-
 (https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Track-Packs)
