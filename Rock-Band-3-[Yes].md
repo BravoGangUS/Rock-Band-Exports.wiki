@@ -1,10 +1,10 @@
 ---
 
 ###Playstation 4 (SIEA), Playstation 4 (SIEE), & Xbox One:
-* Start up RB4.
+* Start up Rock Band 4.
 * On the main menu go to "Get More Songs" then "Store Home".
 * Scroll down to the "Exports" tab and select "Rock Band 3".
-* You will then be taken to a screen to purchase the RB3 export.
+* You will then be taken to a screen to purchase the Rock Band 3 export.
 
 ---
 
