@@ -7,7 +7,12 @@
 ---
 
 ###Playstation 4 (SIEE):
+* Start up Rock Band Blitz.
+* After loading your DLC it will ask you to download the Blitz Soundtrack.
+* Accept it and you will now have the soundtrack on your account.
+* Highlight Rock Band 4 on the PS4 menu then scroll down to My Add-Ons and you should see the individual tracks right at the top.
 
+*Note: These steps are a temporary workaround to getting the songs but require a PS3.*
 
 ---
 
