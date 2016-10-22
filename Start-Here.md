@@ -5,7 +5,6 @@
 [![RockBand 3](http://i.imgur.com/efpJsV8.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-3)
 [![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-Blitz)
 
-[![Track Pack Volume 1](http://i.imgur.com/HDKRKzz.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Track-Packs)
 [![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Track-Packs)
 [![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Track-Packs)
 [![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Track-Packs)
