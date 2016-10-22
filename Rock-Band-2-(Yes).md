@@ -1,3 +1,21 @@
-Playstation 4:
+---
 
-Xbox One:
+###Playstation 4 (SIEA):
+* Download it from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002)
+
+---
+
+###Playstation 4 (SIEE):
+* Currently unavailable.
+
+---
+
+###Xbox One:
+* Sign in to the Xbox Live account with which you exported the track pack.
+* On the Xbox One Home screen, navigate to the My Games and Apps.
+* Navigate to Games.
+* Navigate to Rock Band 4.
+* Press the start button and choose Manage Rock Band 4.
+* Navigate to Ready to Install – If you are entitled to the content, you should see the tracks appear in this section.
+
+---
