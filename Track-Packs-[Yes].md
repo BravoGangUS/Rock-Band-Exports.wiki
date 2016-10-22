@@ -13,7 +13,7 @@
 ---
 
 ###Playstation 4 (SIEE):
-
+* Currently unavailable.
 
 ---
 
