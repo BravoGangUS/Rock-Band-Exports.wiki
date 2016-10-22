@@ -5,4 +5,4 @@
 
 ---
 
-###[[Start Over?]](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
+###[Start Over?](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
