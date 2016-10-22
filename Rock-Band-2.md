@@ -1,3 +1,3 @@
 ###Did you redeem your RB2 manual code to purchase the Rock Band 2 Export Pack in the past?
 * [Yes](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-2-(Yes))
-* [No](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-2-(No))
+* [No](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Offer-Has-Expired)
