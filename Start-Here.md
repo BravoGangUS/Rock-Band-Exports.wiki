@@ -6,7 +6,7 @@
 
 [![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Rock-Band-Blitz)
 [![Green Day Rock Band](http://i.imgur.com/2PMPJSU.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Green-Day-Rock-Band)
-[![Lego Rock Band](http://i.imgur.com/JKuOV30.png)]()
+[![Lego Rock Band](http://i.imgur.com/JKuOV30.png)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Lego-Rock-Band)
 
 [![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Track-Packs)
 [![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Track-Packs)
