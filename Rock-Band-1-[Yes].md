@@ -12,7 +12,7 @@
 ---
 
 ###Xbox One:
-* Sign in to the Xbox Live account with which you purchase the Rock Band Song Export Key.
+* Sign in to the Xbox Live account you used to purchase the Rock Band Song Export Key.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
 * Navigate to Rock Band 4.
