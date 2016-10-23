@@ -11,7 +11,7 @@
 ---
 
 ###Xbox One:
-* Sign in to the Xbox Live account with which you exported Green Day Rock Band.
+* Sign in to the Xbox Live account you used to export Green Day Rock Band.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
 * Navigate to Rock Band 4.
