@@ -2,7 +2,7 @@
  * [Get Started](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
 
 **Exported Already?**
-* [Currently Available for RB4](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Exports-Currently-Available-for-RB4)
+* [Currently Playable on RB4](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Exports-Currently-Available-for-RB4)
 * [Download Instructions](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Download-Instructions)
 
 **Haven't Exported Yet?**
