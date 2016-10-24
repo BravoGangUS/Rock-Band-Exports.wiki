@@ -1,4 +1,5 @@
  * [FAQ](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/FAQ)
+ * [Get Started]()
 
 **Exported Already?**
 * [Currently Available for RB4](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Exports-Currently-Available-for-RB4)
