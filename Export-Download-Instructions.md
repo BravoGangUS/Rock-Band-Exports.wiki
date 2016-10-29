@@ -8,7 +8,7 @@
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577378-How-do-I-export-Rock-Band-1-into-Rock-Band-4-
 
-* SCEE PS4 users go [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462)
+* SCEE PS4 users go [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462) instead.
 
 ---
 ###Rock Band 2
@@ -16,7 +16,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577378-How-do-I-export-Rock-Ba
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577718-How-do-I-export-Rock-Band-2-into-Rock-Band-4-
 
-* SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002)
+* SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002) instead.
 * Currently unavailable for SCEE PS4 users
 
 
@@ -43,7 +43,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577078-How-do-I-download-the-R
 ![Green Day:Rock Band](http://i.imgur.com/2PMPJSU.jpg)
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577198-How-do-I-export-Green-Day-Rock-Band-into-Rock-Band-4-
-* SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412).
+* SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412) instead.
 * Currently unavailable for SCEE PS4 users
 
 ---
@@ -52,7 +52,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577198-How-do-I-export-Green-D
 ![Lego Rock Band](http://i.imgur.com/JKuOV30.png)
 
 https://harmonix.zendesk.com/hc/en-us/articles/218045097-How-do-I-export-Lego-Rock-Band-into-Rock-Band-4-
-* SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)
+* SCEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376) instead.
 * Currently unavilable for SCEE PS4 users
 
 ---
