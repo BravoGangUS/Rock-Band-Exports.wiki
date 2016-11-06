@@ -5,6 +5,7 @@
 * On the main menu go to "Get More Songs" then "Store Home".
 * Scroll down to the "Exports" tab and select "Rock Band 3".
 * You will then be taken to a screen to purchase the Rock Band 3 export.
+* If you are unable to get the export please [contact Harmonix support](https://harmonix.zendesk.com/hc/en-us/requests/new).
 
 ---
 
