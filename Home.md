@@ -17,4 +17,4 @@ The following games **CAN'T BE EXPORTED ANYMORE**:
 
 Even if you buy a brand new copy, owned the game in the past, or have an unused export code it is no longer possible to export.
 
-***Note**: If you exported these last gen then you can download the exports onto RB4 (within the same console family). Check [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Download-Instructions) for instructions.*
+*Note: If you exported these last gen then you can download the exports onto RB4 (within the same console family). Check [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Download-Instructions) for instructions.*
