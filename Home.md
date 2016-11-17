@@ -1,7 +1,5 @@
 #If you *haven't* exported in the past...
 
----
-
 The following games **CAN STILL BE EXPORTED**:
 * Rock Band 3
 * Rock Band Blitz
@@ -18,6 +16,3 @@ The following games **CAN'T BE EXPORTED ANYMORE**:
 * Lego Rock Band
 
 Even if you buy a brand new copy, had one in the past, or have an unused export code it is no longer possible to export.
-
-***
-
