@@ -15,4 +15,4 @@ The following games **CAN'T BE EXPORTED ANYMORE**:
 * Green Day:Rock Band
 * Lego Rock Band
 
-Even if you buy a brand new copy, had one in the past, or have an unused export code it is no longer possible to export.
+Even if you buy a brand new copy, owned the game in the past, or have an unused export code it is no longer possible to export.
