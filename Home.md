@@ -1,5 +1,3 @@
-#If you *haven't* exported in the past...
-
 The following games **CAN STILL BE EXPORTED**:
 * Rock Band 3
 * Rock Band Blitz
