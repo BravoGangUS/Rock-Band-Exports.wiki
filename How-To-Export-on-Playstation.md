@@ -12,7 +12,7 @@
 * _Allow 1 to 3 days for HMX's automatic verification process to entitle you to the RB3 export._
 * Start up Rock Band 4. 
 * On the main menu go to "Get More Songs" then "Store Home".
-* Scroll down to the "Exports" tab and select "Rock Band 3".
+* Scroll down to "Exports" and select "Rock Band 3".
 * Select "RB3 Disc Export Pack".
 * You will then be taken to a screen to purchase the RB3 export. 
 
