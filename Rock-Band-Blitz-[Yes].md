@@ -23,7 +23,6 @@
 
 **Alternate Method(?):**
 
-* Sign in to the Xbox Live account you used to export Rock Band 2.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
 * Navigate to Rock Band 4.
