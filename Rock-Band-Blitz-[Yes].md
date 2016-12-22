@@ -21,7 +21,7 @@
 * The content should appear in your search without a price and prompt you to "Download" the content. 
 * Pressing that Download button will now give you eligibility to re-download the individual songs within the Rock Band Blitz soundtrack from the Xbox Live Marketplace.
 
-**Alternate Method:**
+**Alternate Method(?):**
 
 * Sign in to the Xbox Live account you used to export Rock Band 2.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
