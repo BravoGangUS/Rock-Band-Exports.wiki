@@ -27,6 +27,7 @@ For PS4 (SIEA):
 
 For PS4 (SIEE):
 * [Rock Band Export Pack](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462)
+* [Rock Band 2 Export Pack](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002)
 
 For XB1:
 * [Rock Band 2 Export - Download Instructions](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/592/How-do-I-export-Rock-Band-2-into-Rock-Band-4)
