@@ -13,7 +13,8 @@
 ---
 
 ###Playstation 4 (SIEE):
-* Currently unavailable.
+* [AC/DC Live Track Pack](https://store.playstation.com/#!/en-au/games/addons/ac-dc-live-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBACDCPACCCX112)
+* All other track packs are currently unavailable.
 
 ---
 
