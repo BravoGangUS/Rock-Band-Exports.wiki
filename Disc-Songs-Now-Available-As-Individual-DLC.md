@@ -1,5 +1,9 @@
 Here is the current list of songs from past Rock Band games that are available as DLC.
 
+*Only available as part of a pack.
+
+**Also available as part of the Blitz export.
+
 ***
 
 ![Rock Band 1](http://i.imgur.com/6S3aDQs.png)
@@ -52,7 +56,3 @@ In Too Deep | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/add
 We Are the Champions | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'we-are-the-champions'-queen/cid=UP8802-BLUS30463_00-RBWEARETHCCFF089) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/We-Are-the-Champions-Queen/c2e76a15-6aa2-4ced-b293-dbe00caf5aee)
 We Will Rock You | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'we-will-rock-you'-queen/cid=UP8802-BLUS30463_00-RBWEWILLRCCFF08A) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/We-Will-Rock-You-Queen/2b1319e6-7230-479c-9c5e-103a2c97a670)
 You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'you-give-love-a-bad-name'-bon-jovi/cid=UP8802-BLUS30463_00-RBYOUGIVECCFF067) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/You-Give-Love-a-Bad-Name-Bon-Jovi/529e7f61-d3e5-4dba-9d41-1166131aa913)
-
-*Only available as part of a pack.
-
-**Also available as part of the Blitz export.
