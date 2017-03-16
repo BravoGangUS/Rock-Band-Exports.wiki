@@ -84,7 +84,7 @@ That's What You Get | RB2 | [Purchase](https://store.playstation.com/#!/en-us/ga
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
 Fire (Live) | Lego | [Purchase](http://bit.ly/1UFIw6D) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Fire-Live-Jimi-Hendrix/f42b8010-b9ee-4f53-80cc-8acd1ae97cfc)
-In Too Deep | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'in-too-deep'-sum-41/cid=UP0006-CUSA03284_00-RBINTOODEEPX1941) | Soon
+In Too Deep | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'in-too-deep'-sum-41/cid=UP0006-CUSA03284_00-RBINTOODEEPX1941) | [Purchase](https://www.microsoft.com/en-US/store/p/%22In-Too-Deep%22---Sum-41/C1WFZXKBC5DS)
 We Are the Champions | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'we-are-the-champions'-queen/cid=UP8802-BLUS30463_00-RBWEARETHCCFF089) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/We-Are-the-Champions-Queen/c2e76a15-6aa2-4ced-b293-dbe00caf5aee)
 We Will Rock You | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'we-will-rock-you'-queen/cid=UP8802-BLUS30463_00-RBWEWILLRCCFF08A) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/We-Will-Rock-You-Queen/2b1319e6-7230-479c-9c5e-103a2c97a670)
 You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'you-give-love-a-bad-name'-bon-jovi/cid=UP8802-BLUS30463_00-RBYOUGIVECCFF067) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/You-Give-Love-a-Bad-Name-Bon-Jovi/529e7f61-d3e5-4dba-9d41-1166131aa913)
