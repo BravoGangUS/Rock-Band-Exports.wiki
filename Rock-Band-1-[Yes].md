@@ -1,17 +1,17 @@
 ---
 
-###Playstation 4 (SIEA):
+### Playstation 4 (SIEA):
 * Go to the Rock Band 4 Music Store.
 * Go to the exports section.
 
 ---
 
-###Playstation 4 (SIEE):
+### Playstation 4 (SIEE):
 * Download it from [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462).
 
 ---
 
-###Xbox One:
+### Xbox One:
 * Sign in to the Xbox Live account you used to purchase the Rock Band Song Export Key.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
@@ -21,4 +21,4 @@
 
 ---
 
-###[Go back to the beginning?](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
+### [Go back to the beginning?](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
