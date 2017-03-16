@@ -11,7 +11,7 @@
 ---
 
 Game|PS4 (SIEA)|PS4 (SIEE)|XB1|
-:--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+:--|:--:|:--:|:--:|
 Rock Band 1|Yes|[Yes](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462)|Yes|
 Rock Band 2|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002)|[Yes](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002)|Yes|
 Rock Band 3|Yes|Yes|Yes|
