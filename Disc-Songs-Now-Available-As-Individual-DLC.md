@@ -1,18 +1,26 @@
 Here is the current list of songs from past Rock Band games that are available as DLC.
 
-Song|Origin|Playstation 4|Xbox One|
-:--:|:--:|:--:|:--:|
-Blood Doll* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
-Brainpower* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
-Can't Let Go* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
-Day Late Dollar Short*|RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
-(Don't Fear) The Reaper | RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/'(don't-fear)-the-reaper'-blue-%C3%B6yster-cult/cid=UP0006-CUSA03284_00-RBDONTFEARTH2416) | [Purchase](https://www.microsoft.com/en-us/store/p/dont-fear-the-reaper-blue-oyster-cult/bnqt2jgn7143)
-I Get By* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
-Outside* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
-Run to the Hills |RB1| [Purchase](http://bit.ly/1RBugwa) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Run-to-the-Hills-Original-Version-Iron-Maiden/07194874-b9eb-490f-a411-63c03b9b751e)|
-Seven* |RB1| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
-Tom Sawyer |RB1| [Purchase](http://bit.ly/1OborDr) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Tom-Sawyer-Original-Version-Rush/e33ead84-6b3b-4614-8c3e-f9be42d04f10)|
-Wanted Dead or Alive|RB1|[Purchase](https://store.playstation.com/#!/en-us/games/addons/'wanted-dead-or-alive'-bon-jovi/cid=UP8802-BLUS30463_00-RBWANTEDDCCFF064)|[Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Wanted-Dead-or-Alive-Bon-Jovi/4ff07fe9-a06f-4b58-b879-25be6e9e813b)|
+***
+
+![Rock Band 1](http://i.imgur.com/6S3aDQs.png)
+
+Song|Playstation 4|Xbox One|
+:--:|:--:|:--:|
+Blood Doll* | [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Brainpower* | [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Can't Let Go* | [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Day Late Dollar Short*| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+(Don't Fear) The Reaper | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'(don't-fear)-the-reaper'-blue-%C3%B6yster-cult/cid=UP0006-CUSA03284_00-RBDONTFEARTH2416) | [Purchase](https://www.microsoft.com/en-us/store/p/dont-fear-the-reaper-blue-oyster-cult/bnqt2jgn7143)
+I Get By* | [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Outside* | [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
+Run to the Hills | [Purchase](http://bit.ly/1RBugwa) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Run-to-the-Hills-Original-Version-Iron-Maiden/07194874-b9eb-490f-a411-63c03b9b751e)
+Seven* | [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558)
+Tom Sawyer | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'tom-sawyer-(original-version)'-rush/cid=UP0006-BLUS30050_00-RBTOMSAWYCCF00F1) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Tom-Sawyer-Original-Version-Rush/e33ead84-6b3b-4614-8c3e-f9be42d04f10)|
+Wanted Dead or Alive|[Purchase](https://store.playstation.com/#!/en-us/games/addons/'wanted-dead-or-alive'-bon-jovi/cid=UP8802-BLUS30463_00-RBWANTEDDCCFF064)|[Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Wanted-Dead-or-Alive-Bon-Jovi/4ff07fe9-a06f-4b58-b879-25be6e9e813b)|
+
+***
+
+![Rock Band 2](http://i.imgur.com/iFTya2R.png)
 
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
@@ -32,6 +40,10 @@ Round and Round | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/
 Shoulder To The Plow|RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558)
 Spoonman** |RB2|  [Purchase](https://store.playstation.com/#!/en-us/games/addons/'spoonman'-soundgarden/cid=UP8802-BLUS30463_00-RBSPOONMABD83C00) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Spoonman-Soundgarden/f86c0282-fb80-4553-ae11-d68ea92cb80e)
 That's What You Get | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'that's-what-you-get'-paramore/cid=UP8802-CUSA02084_00-RBTHATSWHATY2055) | [Purchase](https://www.microsoft.com/en-US/store/p/%22Thats-What-You-Get%22---Paramore/BWJGHDP34X22)
+
+***
+
+![Lego Rock Band](http://i.imgur.com/x0S4XJZ.png)
 
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
