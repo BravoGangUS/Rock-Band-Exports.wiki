@@ -1,9 +1,8 @@
-**These are instructions to download PREVIOUSLY EXPORTED CONTENT onto RB4.**
-
+### **These are instructions to download PREVIOUSLY EXPORTED CONTENT onto RB4.**
 *If you haven't exported yet check [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki) to see which games can and can't be exported.*
 
 ---
-###Rock Band 1
+### Rock Band 1
 ![Rock Band 1](http://i.imgur.com/tfyqwRY.png)
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577378-How-do-I-export-Rock-Band-1-into-Rock-Band-4-
@@ -11,7 +10,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577378-How-do-I-export-Rock-Ba
 * SIEE PS4 users go [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462) instead.
 
 ---
-###Rock Band 2
+### Rock Band 2
 ![Rock Band 2](http://i.imgur.com/GpOA8sf.png)
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577718-How-do-I-export-Rock-Band-2-into-Rock-Band-4-
@@ -22,7 +21,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577718-How-do-I-export-Rock-Ba
 
 ---
 
-###Rock Band 3
+### Rock Band 3
 ![Rock Band 3](http://i.imgur.com/efpJsV8.jpg)
 
 * Start up Rock Band 4.
@@ -32,14 +31,14 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577718-How-do-I-export-Rock-Ba
 
 ---
 
-###Rock Band Blitz
+### Rock Band Blitz
 ![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577078-How-do-I-download-the-Rock-Band-Blitz-soundtrack-into-Rock-Band-4-
 
 ---
 
-###Green Day:Rock Band
+### Green Day:Rock Band
 ![Green Day:Rock Band](http://i.imgur.com/2PMPJSU.jpg)
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577198-How-do-I-export-Green-Day-Rock-Band-into-Rock-Band-4-
@@ -48,7 +47,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577198-How-do-I-export-Green-D
 
 ---
 
-###Lego Rock Band
+### Lego Rock Band
 ![Lego Rock Band](http://i.imgur.com/JKuOV30.png)
 
 https://harmonix.zendesk.com/hc/en-us/articles/218045097-How-do-I-export-Lego-Rock-Band-into-Rock-Band-4-
@@ -57,7 +56,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/218045097-How-do-I-export-Lego-Ro
 
 ---
 
-###Track Pack Discs
+### Track Pack Discs
 
 ![Track Pack Volume 1](http://i.imgur.com/HDKRKzz.jpg) ![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg) ![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)
 ![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg) ![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
