@@ -18,7 +18,7 @@
 
 ---
 
-###Xbox One:
+### Xbox One:
 * Sign in to the Xbox Live account with which you exported the track pack.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
