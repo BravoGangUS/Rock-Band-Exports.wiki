@@ -12,11 +12,11 @@
 
 ---
 
-###Xbox One:
+### Xbox One:
 * Buy Rock Band Blitz and start up the game.
 * After loading your DLC it will ask you to download the Blitz Soundtrack. 
 * Accept it and you will now have the soundtrack on your account which should result in the individual Blitz tracks showing up as free in the Xbox Marketplace.
 
 ---
 
-###[Go back to the beginning?](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
+### [Go back to the beginning?](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
