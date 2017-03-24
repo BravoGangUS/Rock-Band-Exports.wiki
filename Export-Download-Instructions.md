@@ -46,7 +46,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577078-How-do-I-download-the-R
 ![Green Day:Rock Band](http://i.imgur.com/2PMPJSU.jpg)
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577198-How-do-I-export-Green-Day-Rock-Band-into-Rock-Band-4-
-* SIEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412) instead.
+* SIEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412).
 * SIEE PS4 users go [here](https://store.playstation.com/#!/en-gb/games/addons/green-day-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBGREENDACX0412).
 
 ---
