@@ -1,4 +1,4 @@
-#General
+# General
 
 **I never exported, is there any way to get the RB1/RB2/Lego export? Can I buy a brand new copy and redeem the unused code? Can I play the game while signed in like for the RB3 export?**
 
@@ -98,7 +98,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 ---
 
 
-#Rock Band 1
+# Rock Band 1
 
 **Will the 9 additional tracks from the European version of RB1 be included when downloading the RB1 export for RB4?**
 
@@ -149,7 +149,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 ---
 ---
 
-#Lego Rock Band
+# Lego Rock Band
 
 **I see the Lego Rock Band Export on the Xbox Marketplace. Can I buy that to get the export?**
 
