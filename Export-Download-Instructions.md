@@ -55,7 +55,7 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577198-How-do-I-export-Green-D
 ![Lego Rock Band](http://i.imgur.com/JKuOV30.png)
 
 https://harmonix.zendesk.com/hc/en-us/articles/218045097-How-do-I-export-Lego-Rock-Band-into-Rock-Band-4-
-* SIEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376) instead.
+* SIEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376).
 * SIEE PS4 users go [here](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376).
 
 ---
