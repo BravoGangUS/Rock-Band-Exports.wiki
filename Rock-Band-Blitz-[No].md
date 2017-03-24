@@ -1,16 +1,14 @@
 ---
 
-###Playstation 4 (SIEA):
+### Playstation 4 (SIEA):
 * Buy Rock Band Blitz.
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800) or search the Playstation Store website for "Rock Band Blitz Soundtrack." 
 
 ---
 
-###Playstation 4 (SIEE):
-* Start up Rock Band Blitz.
-* After loading your DLC it will ask you to download the Blitz Soundtrack.
-* Accept it and you will now have the soundtrack on your account.
-* Highlight Rock Band 4 on the PS4 menu then scroll down to My Add-Ons and you should see the individual tracks right at the top.
+### Playstation 4 (SIEE):
+* Buy Rock Band Blitz.
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800) or search the Playstation Store website for "Rock Band Blitz Soundtrack." 
 
 ---
 
