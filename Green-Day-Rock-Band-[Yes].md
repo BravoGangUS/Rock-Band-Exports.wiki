@@ -1,16 +1,16 @@
 ---
 
-###Playstation 4 (SIEA):
+### Playstation 4 (SIEA):
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412).
 
 ---
 
-###Playstation 4 (SIEE):
-* Currently unavailable.
+### Playstation 4 (SIEE):
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/green-day-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBGREENDACX0412).
 
 ---
 
-###Xbox One:
+### Xbox One:
 * Sign in to the Xbox Live account you used to export Green Day Rock Band.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
@@ -20,4 +20,4 @@
 
 ---
 
-###[Go back to the beginning?](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
+### [Go back to the beginning?](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Start-Here)
