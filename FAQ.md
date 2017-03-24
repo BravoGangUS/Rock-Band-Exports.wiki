@@ -117,7 +117,7 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 ---
 ---
 
-#Rock Band 3
+# Rock Band 3
 
 
 **How do I get verified for the RB3 export?**
