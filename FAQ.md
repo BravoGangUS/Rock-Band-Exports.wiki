@@ -29,8 +29,8 @@ For PS4 (SIEE):
 * [Rock Band Export Pack](https://store.playstation.com/#!/en-gb/games/addons/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462)
 * [Rock Band 2 Export Pack](https://store.playstation.com/#!/en-gb/games/addons/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002)
 * [Rock Band Blitz Soundtrack](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800)
-* [Lego Rock Band Export Pack](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376)
 * [Green Day Rock Band Export Pack](https://store.playstation.com/#!/en-gb/games/addons/green-day-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBGREENDACX0412)
+* [Lego Rock Band Export Pack](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376)
 
 For XB1:
 * [Rock Band 2 Export - Download Instructions](http://harmonixmusic.parature.com/link/portal/16080/16097/Article/592/How-do-I-export-Rock-Band-2-into-Rock-Band-4)
