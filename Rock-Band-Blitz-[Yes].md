@@ -11,13 +11,6 @@
 ---
 
 ### Xbox One:
-* On your Xbox One, navigate to the Xbox Live Marketplace.
-* Search for the individual tracks within the Rock Band Blitz Soundtrack.
-* The content should appear in your search without a price and prompt you to "Download" the content. 
-* Pressing that Download button will now give you eligibility to re-download the individual songs within the Rock Band Blitz soundtrack from the Xbox Live Marketplace.
-
-**Alternate Method(?):**
-
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
 * Navigate to Rock Band 4.
