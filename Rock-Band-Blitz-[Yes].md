@@ -6,7 +6,7 @@
 ---
 
 ### Playstation 4 (SIEE):
-* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800).
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800) or search the Playstation Store website for "Rock Band Blitz Soundtrack." 
 
 ---
 
