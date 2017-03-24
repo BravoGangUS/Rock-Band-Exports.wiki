@@ -15,7 +15,7 @@ Game|PS4 (SIEA)|PS4 (SIEE)|XB1|
 Rock Band 1|Yes|[Yes](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462)|Yes|
 Rock Band 2|[Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002)|[Yes](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002)|Yes|
 Rock Band 3|Yes|Yes|Yes|
-Lego Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)|No|Yes|
+Lego Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376)|[Yes](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376)|Yes|
 Green Day Rock Band|[Yes](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412)|No|Yes|
 Rock Band Blitz| [Yes](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800) |Yes*|Yes|
 AC/DC Live:Track Pack|[Yes](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)|[Yes](https://store.playstation.com/#!/en-au/games/addons/ac-dc-live-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBACDCPACCCX112)|Yes|
