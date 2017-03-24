@@ -36,6 +36,10 @@ https://harmonix.zendesk.com/hc/en-us/articles/217577718-How-do-I-export-Rock-Ba
 
 https://harmonix.zendesk.com/hc/en-us/articles/217577078-How-do-I-download-the-Rock-Band-Blitz-soundtrack-into-Rock-Band-4-
 
+* SIEA users go [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800).
+
+* SIEE users go [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800)
+
 ---
 
 ### Green Day:Rock Band
