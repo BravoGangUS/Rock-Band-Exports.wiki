@@ -1,7 +1,7 @@
 The following games **CAN STILL BE EXPORTED**:
 * Rock Band 3
 * Rock Band Blitz
-* All Track Pack Discs
+* Track Pack Discs
 
 Click one of the "How To Export" links to the right for instructions.
 
