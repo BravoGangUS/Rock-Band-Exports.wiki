@@ -34,7 +34,7 @@
 
 ### Track Pack Discs
 
-![Track Pack Volume 1](http://i.imgur.com/HDKRKzz.jpg) ![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg) ![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)
+![Track Pack Volume 2](http://i.imgur.com/tPzQXv5.jpg) ![Classic Rock Track Pack](http://i.imgur.com/65mhDiC.jpg)
 ![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg)
 ![AC/DC Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
 
