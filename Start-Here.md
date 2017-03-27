@@ -15,10 +15,7 @@
 [![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Track-Packs)
 
 ---
-Useful info to know before proceeding.
 
 **SIEA**: Formerly known as SCEA, this includes the United States and Canada among others.
 
 **SIEE**: Formerly known as SCEE, this includes Europe, Australia, and New Zealand among others.
-
----
