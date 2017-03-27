@@ -2,6 +2,12 @@
 *If you haven't exported yet check [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki) to see which games can and can't be exported.*
 
 ---
+
+**SIEA**: Formerly known as SCEA, this includes the United States and Canada among others.
+
+**SIEE**: Formerly known as SCEE, this includes Europe, Australia, and New Zealand among others.
+
+---
 ### Rock Band 1
 ![Rock Band 1](http://i.imgur.com/tfyqwRY.png)
 
