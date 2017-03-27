@@ -16,7 +16,7 @@
 
 ---
 
-Useful info to know before proceeding
+### Useful info to know before proceeding
 
 **SIEA**: Formerly known as SCEA, this includes the United States and Canada among others.
 
