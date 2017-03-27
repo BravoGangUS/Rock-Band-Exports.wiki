@@ -16,6 +16,8 @@
 
 ---
 
+Useful info to know before proceeding
+
 **SIEA**: Formerly known as SCEA, this includes the United States and Canada among others.
 
 **SIEE**: Formerly known as SCEE, this includes Europe, Australia, and New Zealand among others.
