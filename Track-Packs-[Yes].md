@@ -13,8 +13,11 @@
 ---
 
 ### Playstation 4 (SIEE):
-* [AC/DC Live Track Pack](https://store.playstation.com/#!/en-au/games/addons/ac-dc-live-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBACDCPACCCX112)
-* All other track packs are currently unavailable.
+* [Rock Band Export Pack](https://store.playstation.com/#!/en-gb/games/addons/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462)
+* [Rock Band 2 Export Pack](https://store.playstation.com/#!/en-gb/games/addons/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002)
+* [Rock Band Blitz Soundtrack](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800)
+* [Green Day Rock Band Export Pack](https://store.playstation.com/#!/en-gb/games/addons/green-day-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBGREENDACX0412)
+* [Lego Rock Band Export Pack](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376)
 
 ---
 
