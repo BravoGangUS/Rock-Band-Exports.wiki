@@ -11,14 +11,14 @@
 ### Rock Band 1
 ![Rock Band 1](http://i.imgur.com/tfyqwRY.png)
 
-PS4 (SIEA):
+**PS4 (SIEA)**:
 * Go to the Rock Band 4 Music Store.
 * Go to the exports section.
 
-PS4 (SIEE):
+**PS4 (SIEE)**:
 * Download it from [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462) or search for "Rock Band Export Pack" on the Playstation Store.
 
-XB1:
+**XB1**:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
@@ -30,13 +30,13 @@ XB1:
 ### Rock Band 2
 ![Rock Band 2](http://i.imgur.com/GpOA8sf.png)
 
-PS4 (SIEA):
+**PS4 (SIEA)**:
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
 
-PS4 (SIEE):
+**PS4 (SIEE)**:
 * Download the export from [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
 
-XB1:
+**XB1**:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
@@ -60,13 +60,13 @@ XB1:
 ![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
 
-PS4 (SIEA):
+**PS4 (SIEA)**:
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800) or search "Rock Band Blitz Soundtrack" on the Playstation Store.
 
-PS4 (SIEE):
+**PS4 (SIEE)**:
 * Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800) or search "Rock Band Blitz Soundtrack" on the Playstation Store.
 
-XB1:
+**XB1**:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
@@ -79,14 +79,13 @@ XB1:
 ### Green Day:Rock Band
 ![Green Day:Rock Band](http://i.imgur.com/2PMPJSU.jpg)
 
-PS4 (SIEA):
+**PS4 (SIEA)**:
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412) or search "Green Day Rock Band Export Pack" on the Playstation Store.
 
-PS4 (SIEE):
+**PS4 (SIEE)**:
 * Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/green-day-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBGREENDACX0412) or search "Green Day Rock Band Export Pack" on the Playstation Store.
 
-
-XB1:
+**XB1**:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
@@ -99,13 +98,13 @@ XB1:
 ### Lego Rock Band
 ![Lego Rock Band](http://i.imgur.com/JKuOV30.png)
 
-PS4 (SIEA):
+**PS4 (SIEA)**:
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376) or search "Lego Rock Band Export Pack" on the Playstation Store.
 
-PS4 (SIEE):
+**PS4 (SIEE)**:
 * Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376) or search "Lego Rock Band Export Pack" on the Playstation Store.
 
-XB1:
+**XB1**:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
