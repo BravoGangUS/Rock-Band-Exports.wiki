@@ -59,9 +59,12 @@ XB1:
 ### Rock Band Blitz
 ![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
-* SIEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800).
 
-* SIEE PS4 users go [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800).
+PS4 (SIEA):
+* Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800) or search "Rock Band Blitz Soundtrack" on the Playstation Store.
+
+PS4 (SIEE):
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800) or search "Rock Band Blitz Soundtrack" on the Playstation Store.
 
 XB1:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
@@ -76,8 +79,12 @@ XB1:
 ### Green Day:Rock Band
 ![Green Day:Rock Band](http://i.imgur.com/2PMPJSU.jpg)
 
-* SIEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412).
-* SIEE PS4 users go [here](https://store.playstation.com/#!/en-gb/games/addons/green-day-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBGREENDACX0412).
+PS4 (SIEA):
+* Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412) or search "Green Day Rock Band Export Pack" on the Playstation Store.
+
+PS4 (SIEE):
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/green-day-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBGREENDACX0412) or search "Green Day Rock Band Export Pack" on the Playstation Store.
+
 
 XB1:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
@@ -92,8 +99,11 @@ XB1:
 ### Lego Rock Band
 ![Lego Rock Band](http://i.imgur.com/JKuOV30.png)
 
-* SIEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376).
-* SIEE PS4 users go [here](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376).
+PS4 (SIEA):
+* Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376) or search "Lego Rock Band Export Pack" on the Playstation Store.
+
+PS4 (SIEE):
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376) or search "Lego Rock Band Export Pack" on the Playstation Store.
 
 XB1:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
