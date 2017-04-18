@@ -11,7 +11,12 @@
 ### Rock Band 1
 ![Rock Band 1](http://i.imgur.com/tfyqwRY.png)
 
-* SIEE PS4 users go [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462) instead.
+PS4 (SIEA):
+* Go to the Rock Band 4 Music Store.
+* Go to the exports section.
+
+PS4 (SIEE):
+* Download it from [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462) or search for "Rock Band Export Pack" on the Playstation Store.
 
 XB1:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
@@ -25,8 +30,11 @@ XB1:
 ### Rock Band 2
 ![Rock Band 2](http://i.imgur.com/GpOA8sf.png)
 
-* SIEA PS4 users go [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002).
-* SIEE PS4 users go [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002).
+PS4 (SIEA):
+* Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
+
+PS4 (SIEE):
+* Download the export from [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
 
 XB1:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
