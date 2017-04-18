@@ -120,6 +120,7 @@
 ![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg) ![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
 
 **PS4 (SIEA)**:
+* [AC/DC Live: Track Pack](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
 * [Track Pack Volume 2](https://store.playstation.com/#!/en-us/games/addons/rock-band-track-pack-vol-2-export-pack/cid=UP0006-CUSA03284_00-RBTRACKP2CCF00DD)
 * [Classic Rock Track Pack](https://store.playstation.com/#!/en-us/games/addons/track-pack-vol-3-classic-rock/cid=UP0006-BLUS30050_00-RBTRACKP3CCF01ED?smcid=pdc:shop-now:games:ps-playstation-store)
 * [Metal Track Pack](https://store.playstation.com/#!/en-us/games/addons/rock-band-metal-track-pack-export/cid=UP0006-CUSA03284_00-RBTRACKP5CCF023F)
