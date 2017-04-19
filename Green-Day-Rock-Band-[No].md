@@ -1,6 +1,6 @@
 ---
 
-###The export offer for this game has already expired however all the songs are available for purchase in the Playstation Store/Xbox Marketplace.
+### The export offer for this game has already expired however all the songs are available for purchase in the Playstation Store/Xbox Marketplace.
 
 ---
 
