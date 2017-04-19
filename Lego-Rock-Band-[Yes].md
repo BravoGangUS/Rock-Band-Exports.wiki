@@ -1,12 +1,12 @@
 ---
 
 ### Playstation 4 (SIEA):
-* Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376).
+* Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376) or search "Lego Rock Band Export Pack" on the Playstation Store.
 
 ---
 
 ### Playstation 4 (SIEE):
-* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376).
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/lego-rock-band-export-pack/cid=EP0006-CUSA03384_00-XRBLRBEXPOXF0376) or search "Lego Rock Band Export Pack" on the Playstation Store.
 
 ---
 
