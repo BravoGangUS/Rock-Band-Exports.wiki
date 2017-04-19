@@ -16,7 +16,7 @@
 * Go to the exports section.
 
 **PS4 (SIEE)**:
-* Download it from [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462) or search for "Rock Band Export Pack" on the Playstation Store.
+* Download it from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-export-pack/cid=EP0006-CUSA03384_00-RBRB1DISCEXP2462) or search for "Rock Band Export Pack" on the Playstation Store.
 
 **XB1**:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
@@ -34,7 +34,7 @@
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
 
 **PS4 (SIEE)**:
-* Download the export from [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
 
 **XB1**:
 * Sign in to the Xbox Live account which you previously used to export the game on 360.
@@ -120,7 +120,7 @@
 ![Metal Track Pack](http://i.imgur.com/Y7z1xxV.jpg) ![Country Track Pack](http://i.imgur.com/EApJpTl.jpg) ![Country Track Pack Vol 2](http://i.imgur.com/dcPwcTL.jpg) ![AC/DC Live Track Pack](http://i.imgur.com/Ht5M7zf.jpg)
 
 **PS4 (SIEA)**:
-* [AC/DC Live: Track Pack](https://store.playstation.com/#!/en-ca/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
+* [AC/DC Live: Track Pack](https://store.playstation.com/#!/en-us/games/addons/ac-dc-live-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBACDCPACCCF0112)
 * [Track Pack Volume 2](https://store.playstation.com/#!/en-us/games/addons/rock-band-track-pack-vol-2-export-pack/cid=UP0006-CUSA03284_00-RBTRACKP2CCF00DD)
 * [Classic Rock Track Pack](https://store.playstation.com/#!/en-us/games/addons/track-pack-vol-3-classic-rock/cid=UP0006-BLUS30050_00-RBTRACKP3CCF01ED?smcid=pdc:shop-now:games:ps-playstation-store)
 * [Metal Track Pack](https://store.playstation.com/#!/en-us/games/addons/rock-band-metal-track-pack-export/cid=UP0006-CUSA03284_00-RBTRACKP5CCF023F)
