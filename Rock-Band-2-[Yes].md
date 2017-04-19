@@ -6,7 +6,7 @@
 ---
 
 ### Playstation 4 (SIEE):
-* Download the export from [here](https://store.playstation.com/#!/fi-fi/pelit/lis%c3%a4sis%c3%a4lt%c3%b6/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
+* Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-2-export-pack/cid=EP0006-CUSA03384_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
 
 ---
 
