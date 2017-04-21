@@ -9,7 +9,7 @@
 
 ---
 
-![Rock Band 1](http://i.imgur.com/6S3aDQs.png)
+![Rock Band 1](http://i.imgur.com/VjgzvON.png)
 
 **PS4 (SIEA)**:
 * Go to the Rock Band 4 Music Store.
