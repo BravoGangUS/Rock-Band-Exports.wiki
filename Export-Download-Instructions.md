@@ -8,8 +8,8 @@
 **SIEE**: Formerly known as SCEE, this includes Europe, Australia, and New Zealand among others.
 
 ---
-### Rock Band 1
-![Rock Band 1](http://i.imgur.com/tfyqwRY.png)
+
+![Rock Band 1](http://i.imgur.com/6S3aDQs.png)
 
 **PS4 (SIEA)**:
 * Go to the Rock Band 4 Music Store.
@@ -27,8 +27,8 @@
 * Navigate to Ready to Install – If you are entitled to the content, you should see the tracks appear in this section.
 
 ---
-### Rock Band 2
-![Rock Band 2](http://i.imgur.com/GpOA8sf.png)
+
+![Rock Band 2](http://i.imgur.com/iFTya2R.png)
 
 **PS4 (SIEA)**:
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
@@ -55,9 +55,7 @@
 * You will then be taken to a screen to purchase the RB3 export.
 
 ---
-
-### Rock Band Blitz
-![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
+![Rock Band Blitz](http://i.imgur.com/WfYbACC.png)
 
 
 **PS4 (SIEA)**:
@@ -75,9 +73,7 @@
 * Navigate to Ready to Install – If you are entitled to the content, you should see the tracks appear in this section.
 
 ---
-
-### Green Day:Rock Band
-![Green Day:Rock Band](http://i.imgur.com/2PMPJSU.jpg)
+![Green Day:Rock Band](http://i.imgur.com/5wQczoE.png)
 
 **PS4 (SIEA)**:
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/green-day-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBGREENDACCF0412) or search "Green Day Rock Band Export Pack" on the Playstation Store.
@@ -95,8 +91,7 @@
 
 ---
 
-### Lego Rock Band
-![Lego Rock Band](http://i.imgur.com/JKuOV30.png)
+![Lego Rock Band](http://i.imgur.com/x0S4XJZ.png)
 
 **PS4 (SIEA)**:
 * Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/lego-rock-band-export-pack/cid=UP0006-CUSA03284_00-RBLRBEXPOCCF0376) or search "Lego Rock Band Export Pack" on the Playstation Store.
