@@ -46,8 +46,7 @@
 
 ---
 
-### Rock Band 3
-![Rock Band 3](http://i.imgur.com/efpJsV8.jpg)
+![Rock Band 3](http://i.imgur.com/JT1Mtmo.png)
 
 * Start up Rock Band 4.
 * On the main menu go to "Get More Songs" then "Store Home".
