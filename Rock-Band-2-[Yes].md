@@ -1,7 +1,7 @@
 ---
 
 ### Playstation 4 (SIEA):
-* Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002).
+* Download the export from [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-2-export-pack/cid=UP8802-CUSA02084_00-RBRB2EXPOCCF0002) or search "Rock Band 2 Export Pack" on the Playstation Store.
 
 ---
 
