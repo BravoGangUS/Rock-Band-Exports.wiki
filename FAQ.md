@@ -105,7 +105,9 @@ You Give Love a Bad Name | Lego | [Purchase](https://store.playstation.com/#!/en
 
 **Will the 9 additional tracks from the European version of RB1 be included when downloading the RB1 export for RB4?**
 
-* No they are unavailable due to licensing complications. [Source](https://www.reddit.com/r/Rockband/comments/40z637/rock_band_1_export_now_available_for_scea_msft/cyzndrr)
+* No they are included due to [licensing complications](https://www.reddit.com/r/Rockband/comments/40z637/rock_band_1_export_now_available_for_scea_msft/cyzndrr). If you want these songs you will need to purchase them. The songs available for purchase are Beetlebum, Countdown to Insanity, Perfekte Welle, Hysteria, Rock n Roll Star, and New Wave.
+
+
 
 ---
 
