@@ -47,6 +47,16 @@ That's What You Get | RB2 | [Purchase](https://store.playstation.com/#!/en-us/ga
 
 ***
 
+![Rock Band 3](http://i.imgur.com/cgbU8vw.png)
+
+Song|Origin|Playstation 4|Xbox One|
+:--:|:--:|:--:|:--:|
+Beast and the Harlot |RB3| [Purchase](https://store.playstation.com/#!/en-us/games/addons/'beast-and-the-harlot'-avenged-sevenfold/cid=UP8802-CUSA02084_00-RBBEASTANDTH2310) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558)
+Free Bird | RB3 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'free-bird'-lynyrd-skynyrd/cid=UP8802-CUSA02084_00-RBFREEBIRDXX2337) | [Purchase]()
+
+
+***
+
 ![Lego Rock Band](http://i.imgur.com/x0S4XJZ.png)
 
 Song|Origin|Playstation 4|Xbox One|
