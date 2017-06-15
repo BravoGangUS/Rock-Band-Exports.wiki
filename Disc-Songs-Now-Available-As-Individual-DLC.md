@@ -29,7 +29,7 @@ Wanted Dead or Alive|[Purchase](https://store.playstation.com/#!/en-us/games/add
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
 A Jagged Gorgeous Winter* |RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558)
-Ace of Spades | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'ace-of-spades-'08'-mot%c3%b6rhead/cid=UP8802-CUSA02084_00-RBACEOFSPADE2051) | [Purchase]()
+Ace of Spades | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'ace-of-spades-'08'-mot%c3%b6rhead/cid=UP8802-CUSA02084_00-RBACEOFSPADE2051) | [Purchase](https://www.microsoft.com/en-US/store/p/-Ace-of-Spades-08---Mot-rhead/BS5BRKJJ4Q7K)
 Alive (Live) |RB2| [Purchase](http://bit.ly/1kW8p5E) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Alive-Live-Drop-in-the-Park-Pearl-Jam/95a806e9-78e4-489f-9cc9-1832ee69b4e4)
 Carry On Wayward Son | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'carry-on-wayward-son'-kansas/cid=UP8802-CUSA02084_00-RBCARRYONWAY2042) | [Purchase](https://www.microsoft.com/en-us/store/p/carry-on-wayward-son-kansas/bxrjhmsxdcq9)
 Chop Suey! | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'chop-suey'-system-of-a-down/cid=UP8802-CUSA02084_00-RBCHOPSUEYXX2069) | [Purchase](https://www.microsoft.com/en-US/store/p/%22Chop-Suey%22---System-of-a-Down/C45DXZQLC7V9)
@@ -51,8 +51,8 @@ That's What You Get | RB2 | [Purchase](https://store.playstation.com/#!/en-us/ga
 
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
-Beast and the Harlot |RB3| [Purchase](https://store.playstation.com/#!/en-us/games/addons/'beast-and-the-harlot'-avenged-sevenfold/cid=UP8802-CUSA02084_00-RBBEASTANDTH2310) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558)
-Free Bird | RB3 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'free-bird'-lynyrd-skynyrd/cid=UP8802-CUSA02084_00-RBFREEBIRDXX2337) | [Purchase]()
+Beast and the Harlot |RB3| [Purchase](https://store.playstation.com/#!/en-us/games/addons/'beast-and-the-harlot'-avenged-sevenfold/cid=UP8802-CUSA02084_00-RBBEASTANDTH2310) | [Purchase](https://www.microsoft.com/en-US/store/p/-Beast-and-the-Harlot---Avenged-Sevenfold/BXQMHF31GRBQ)
+Free Bird | RB3 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'free-bird'-lynyrd-skynyrd/cid=UP8802-CUSA02084_00-RBFREEBIRDXX2337) | [Purchase](https://www.microsoft.com/en-US/store/p/-Free-Bird---Lynyrd-Skynyrd/BS7GS32TJ4Z4)
 
 
 ***
