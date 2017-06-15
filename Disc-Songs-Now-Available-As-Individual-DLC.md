@@ -2,7 +2,9 @@ Here is the current list of songs from past Rock Band games that are available a
 
 *Only available as part of a pack.
 
-**Also available as part of the Blitz export.
+**Available as part of the Blitz export which is still available.
+
+***Available as part of the RB3 export which is still available.
 
 ***
 
@@ -51,8 +53,8 @@ That's What You Get | RB2 | [Purchase](https://store.playstation.com/#!/en-us/ga
 
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
-Beast and the Harlot |RB3| [Purchase](https://store.playstation.com/#!/en-us/games/addons/'beast-and-the-harlot'-avenged-sevenfold/cid=UP8802-CUSA02084_00-RBBEASTANDTH2310) | [Purchase](https://www.microsoft.com/en-US/store/p/-Beast-and-the-Harlot---Avenged-Sevenfold/BXQMHF31GRBQ)
-Free Bird | RB3 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'free-bird'-lynyrd-skynyrd/cid=UP8802-CUSA02084_00-RBFREEBIRDXX2337) | [Purchase](https://www.microsoft.com/en-US/store/p/-Free-Bird---Lynyrd-Skynyrd/BS7GS32TJ4Z4)
+Beast and the Harlot*** |RB3| [Purchase](https://store.playstation.com/#!/en-us/games/addons/'beast-and-the-harlot'-avenged-sevenfold/cid=UP8802-CUSA02084_00-RBBEASTANDTH2310) | [Purchase](https://www.microsoft.com/en-US/store/p/-Beast-and-the-Harlot---Avenged-Sevenfold/BXQMHF31GRBQ)
+Free Bird*** | RB3 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'free-bird'-lynyrd-skynyrd/cid=UP8802-CUSA02084_00-RBFREEBIRDXX2337) | [Purchase](https://www.microsoft.com/en-US/store/p/-Free-Bird---Lynyrd-Skynyrd/BS7GS32TJ4Z4)
 
 
 ***
