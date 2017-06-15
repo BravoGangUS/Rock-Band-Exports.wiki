@@ -47,7 +47,7 @@ That's What You Get | RB2 | [Purchase](https://store.playstation.com/#!/en-us/ga
 
 ***
 
-![Rock Band 3](http://i.imgur.com/cgbU8vw.png)
+![Rock Band 3](http://i.imgur.com/JT1Mtmo.png)
 
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
