@@ -10,7 +10,7 @@
 
 * No, Harmonix would need to re-license the songs to be able to sell them as DLC. As of 2017, they are currently releasing *select* songs from past games as part of Rock Band Rewind. If there are any that you are particularly interested in be sure to [request it](http://www.rockband.com/request) so they see which songs have the most interest.
 
-**For a current list of songs from these games that are currently available as DLC go [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Disc-Songs-Now-Available-As-Individual-DLC).**
+*For a current list of songs from these games that are currently available as DLC go [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Disc-Songs-Now-Available-As-Individual-DLC).*
 
 ---
 
