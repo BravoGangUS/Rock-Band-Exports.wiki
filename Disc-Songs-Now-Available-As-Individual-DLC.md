@@ -30,7 +30,7 @@ Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
 A Jagged Gorgeous Winter* |RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558)
 Ace of Spades | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'ace-of-spades-'08'-mot%c3%b6rhead/cid=UP8802-CUSA02084_00-RBACEOFSPADE2051) | [Purchase](https://www.microsoft.com/en-US/store/p/-Ace-of-Spades-08---Mot-rhead/BS5BRKJJ4Q7K)
-Alive (Live) |RB2| [Purchase](http://bit.ly/1kW8p5E) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Alive-Live-Drop-in-the-Park-Pearl-Jam/95a806e9-78e4-489f-9cc9-1832ee69b4e4)
+Alive (Live) |RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/'alive-(live-drop-in-the-park)'-pearl-jam/cid=UP0006-BLUS30050_00-RBALIVELICCF0295) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Alive-Live-Drop-in-the-Park-Pearl-Jam/95a806e9-78e4-489f-9cc9-1832ee69b4e4)
 Carry On Wayward Son | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'carry-on-wayward-son'-kansas/cid=UP8802-CUSA02084_00-RBCARRYONWAY2042) | [Purchase](https://www.microsoft.com/en-us/store/p/carry-on-wayward-son-kansas/bxrjhmsxdcq9)
 Chop Suey! | RB2 | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'chop-suey'-system-of-a-down/cid=UP8802-CUSA02084_00-RBCHOPSUEYXX2069) | [Purchase](https://www.microsoft.com/en-US/store/p/%22Chop-Suey%22---System-of-a-Down/C45DXZQLC7V9)
 Conventional Lover* |RB2| [Purchase](https://store.playstation.com/#!/en-us/games/addons/30-song-mega-pack/cid=UP8802-CUSA02084_00-RB4PREORDER30PAC) | [Purchase](https://store.xbox.com/en-US/Xbox-One/Bundle/30-Song-Mega-Pack/3c33a6bb-a7d9-49ad-a5f5-745670466558) |
@@ -61,7 +61,7 @@ Free Bird | RB3 | [Purchase](https://store.playstation.com/#!/en-us/games/addons
 
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
-Fire (Live) | Lego | [Purchase](http://bit.ly/1UFIw6D) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Fire-Live-Jimi-Hendrix/f42b8010-b9ee-4f53-80cc-8acd1ae97cfc)
+Fire (Live) | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'fire-(live)'-jimi-hendrix/cid=UP0006-BLUS30050_00-RBFIRELIVFFF0052) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/Fire-Live-Jimi-Hendrix/f42b8010-b9ee-4f53-80cc-8acd1ae97cfc)
 In Too Deep | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'in-too-deep'-sum-41/cid=UP0006-CUSA03284_00-RBINTOODEEPX1941) | [Purchase](https://www.microsoft.com/en-US/store/p/%22In-Too-Deep%22---Sum-41/C1WFZXKBC5DS)
 We Are the Champions | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'we-are-the-champions'-queen/cid=UP8802-BLUS30463_00-RBWEARETHCCFF089) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/We-Are-the-Champions-Queen/c2e76a15-6aa2-4ced-b293-dbe00caf5aee)
 We Will Rock You | Lego | [Purchase](https://store.playstation.com/#!/en-us/games/addons/'we-will-rock-you'-queen/cid=UP8802-BLUS30463_00-RBWEWILLRCCFF08A) | [Purchase](https://store.xbox.com/en-US/Xbox-One/DLC/We-Will-Rock-You-Queen/2b1319e6-7230-479c-9c5e-103a2c97a670)
