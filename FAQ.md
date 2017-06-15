@@ -47,9 +47,9 @@ For XB1:
 
 **I missed my chance to export RB1, RB2, and Lego. Will they release all the songs as DLC?**
 
-* No. Harmonix would need to re-license the songs to be able to sell them as DLC which is something they don't currently plan on doing. If they *do* re-license anything it will likely only be select songs that are popular/highly requested rather than the entire setlist.
+* No, Harmonix would need to re-license the songs to be able to sell them as DLC. As of 2017, they are currently releasing *select* songs from past games as part of Rock Band Rewind. If there are any that you are particularly interested in be sure to [request it](http://www.rockband.com/request) so they see which songs have the most interest.
 
-Here is the current list of songs from those games that are available as DLC:
+Here is the current list of songs from those games that are currently available as DLC:
 
 Song|Origin|Playstation 4|Xbox One|
 :--:|:--:|:--:|:--:|
