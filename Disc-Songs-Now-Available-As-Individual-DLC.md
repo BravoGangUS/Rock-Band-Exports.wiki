@@ -4,7 +4,7 @@ Here is the current list of songs from past Rock Band games that are available a
 
 **Available as part of the Blitz export which is still available.
 
-***Different version from the one originally on disc. Ex. Live or Original rather than Studio or Cover.
+***Different version from the one originally on disc. Ex) Live version rather than studio or original version rather than a cover.
 
 ***
 
