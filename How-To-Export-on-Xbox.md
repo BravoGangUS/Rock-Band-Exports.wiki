@@ -21,7 +21,6 @@
 
 ![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
-*Note: Xbox 360 is required to export RB Blitz.*
 * Buy Rock Band Blitz.
 * Sign in to the Xbox Live account you used to purchase RB Blitz.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
