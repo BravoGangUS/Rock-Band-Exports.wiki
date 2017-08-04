@@ -22,9 +22,13 @@
 ![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
 *Note: Xbox 360 is required to export RB Blitz.*
-* Buy Rock Band Blitz and start up the game.
-* After loading your DLC it will ask you to download the Blitz Soundtrack. 
-* Accept it and you will now have the soundtrack on your account which should result in the individual Blitz tracks showing up as free in the Xbox Marketplace.
+* Buy Rock Band Blitz.
+* Sign in to the Xbox Live account you used to purchase RB Blitz.
+* On the Xbox One Home screen, navigate to the My Games and Apps.
+* Navigate to Games.
+* Navigate to Rock Band 4.
+* Press the start button and choose Manage Rock Band 4.
+* Navigate to Ready to Install – You should see the tracks appear in this section.
 
 ---
 
