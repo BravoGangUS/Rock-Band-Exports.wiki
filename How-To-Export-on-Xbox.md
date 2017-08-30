@@ -29,6 +29,8 @@
 * Press the start button and choose Manage Rock Band 4.
 * Navigate to Ready to Install – You should see the tracks appear in this section.
 
+**NOTE: http://forums.harmonixmusic.com/discussion/283025/rock-band-blitz-xbox-360-price-error**
+
 ---
 
 ### Track Pack Discs
