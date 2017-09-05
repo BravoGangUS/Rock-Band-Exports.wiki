@@ -64,7 +64,7 @@
 * Download the export from [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800) or search "Rock Band Blitz Soundtrack" on the Playstation Store.
 
 **XB1**:
-* Sign in to the Xbox Live account which you previously used to export the game on 360.
+* Sign in to the Xbox Live account which you previously used to purchase Rock Band Blitz.
 * On the Xbox One Home screen, navigate to the My Games and Apps.
 * Navigate to Games.
 * Navigate to Rock Band 4.
