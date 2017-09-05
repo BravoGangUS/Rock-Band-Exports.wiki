@@ -21,13 +21,7 @@
 
 ![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
-* Buy Rock Band Blitz.
-* Sign in to the Xbox Live account you used to purchase RB Blitz.
-* On the Xbox One Home screen, navigate to the My Games and Apps.
-* Navigate to Games.
-* Navigate to Rock Band 4.
-* Press the start button and choose Manage Rock Band 4.
-* Navigate to Ready to Install – You should see the tracks appear in this section.
+* **Rock Band Blitz is no longer available for purchase and thus can't be exported unless you already purchased it. If you purchased it before it was removed head [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Download-Instructions) for instructions.**
 
 **NOTE: http://forums.harmonixmusic.com/discussion/283025/rock-band-blitz-xbox-360-price-error**
 
