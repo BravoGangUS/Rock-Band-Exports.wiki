@@ -22,13 +22,7 @@
 
 ![Rock Band Blitz](http://i.imgur.com/2PMhsXY.jpg)
 
-**Instructions for US/CA users**: 
-* Buy RB:Blitz.
-* Go [here](https://store.playstation.com/#!/en-us/games/addons/rock-band-blitz-soundtrack/cid=UP8802-CUSA02084_00-RBBLITZPA01EB800) to download the export or search the PS Store website for "Rock Band Blitz Soundtrack." 
-
-**Instructions for EU/AU users**: 
-* Buy RB:Blitz.
-* Go [here](https://store.playstation.com/#!/en-gb/games/addons/rock-band-blitz-soundtrack-export-pack/cid=EP8802-CUSA02901_00-RBBLITZPA01EB800) to download the export or search the PS Store website for "Rock Band Blitz Soundtrack." 
+* *Rock Band Blitz is no longer available for purchase and thus can't be exported unless you already purchased it. If you purchased it before it was removed head [here](https://github.com/BravoGangUS/Rock-Band-Exports/wiki/Export-Download-Instructions) for instructions.*
 
 ---
 
